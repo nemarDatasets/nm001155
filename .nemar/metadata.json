@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mohammad Rezaei": {},
+    "Hiwa  Mohammadi": {},
+    "Habibolah  Khazaie": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/3hx58k232n.4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.dib.2017.09.033",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001155",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001155",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "7.27 GB (23 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Polysomnographic EEG, EOG and EMG recordings from a cross-sectional study comparing individuals with psychophysiological insomnia and normal sleepers. The BIDS conversion contains 22 EDF recordings from 11 subject labels, totalling about 176 hours of data sampled at 256 Hz. It is a signal-identical conversion of the original Mendeley Data release.",
+  "methods_description": "Overnight EEG, EOG and EMG recordings stored as EDF files with a 256 Hz sampling frequency. The BIDS conversion copied the files unmodified and anonymised only the header date, patient and recording fields.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EOG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "Sleep Initiation and Maintenance Disorders",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007319"
+    },
+    {
+      "term": "psychophysiological insomnia"
+    },
+    {
+      "term": "sleep"
+    }
+  ],
+  "source_hash": "494246c2724317bf337d8391bcb27d2dbd5ab7bb75823e573d8dd491a75d191c"
+}
