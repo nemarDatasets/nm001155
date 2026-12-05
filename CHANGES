@@ -1,0 +1,11 @@
+1.0.1 2026-12-05
+  - normalized SourceDatasets DOI to bare identifier.
+  - added README citation section.
+  - generated factual overview section from dataset metadata.
+  - generated factual conversion section from dataset metadata.
+  - added conditional licence and ethics status section.
+  - added factual at-a-glance summary.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
+1.0.0 2026-12-05
+  - NEMAR BIDS conversion of EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects (DOI 10.17632/3hx58k232n.4): recordings converted without altering the signals.

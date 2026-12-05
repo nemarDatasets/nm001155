@@ -1,0 +1,23 @@
+{
+  "Name": "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Mohammad Rezaei",
+    "Hiwa  Mohammadi",
+    "Habibolah  Khazaie"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/3hx58k232n.4",
+      "URL": "https://data.mendeley.com/datasets/3hx58k232n/4"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.dib.2017.09.033",
+    "https://data.mendeley.com/datasets/3hx58k232n/4"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
