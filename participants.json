@@ -1,5 +1,8 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Subject label: the group word (normal or insomnia) and the number from the upstream file name"
+  },
+  "group": {
+    "Description": "Group named in the upstream file name: `Raw_Signal_Psycophysiological_Insomnia_NN.edf` (psychophysiological insomnia) or `Normal_Subject_NN.edf` (normal sleep)"
   }
 }

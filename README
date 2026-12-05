@@ -2,8 +2,8 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects. This deposit contains 11 participant(s); 22 EEG recording(s); task(s): normal, signalpsycophysiologicalinsomnia. Source record: https://data.mendeley.com/datasets/3hx58k232n/4.
-This BIDS dataset contains 22 recordings (22 EDF) from 11 subject labels, 176.4 h of data in total (measured from the file headers).
+BIDS (raw) EEG dataset: EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects. This deposit contains 22 participant(s); 22 EEG recording(s); task(s): sleep. Source record: https://data.mendeley.com/datasets/3hx58k232n/4.
+This BIDS dataset contains 22 recordings (22 EDF) from 22 subject labels, 176.4 h of data in total (measured from the file headers).
 
 
 ## Citation and contact
@@ -13,11 +13,12 @@ Mohammad Rezaei, Hiwa  Mohammadi, Habibolah  Khazaie. "EEG/EOG/EMG data from a c
 ## Source
 Upstream record: EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects, https://doi.org/10.17632/3hx58k232n.4 (CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.1016/j.dib.2017.09.033
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 11 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Participant count: the upstream record text states no participant count of its own for these files; the 22 subject labels come from the upstream file names, 11 `Normal_Subject_NN.edf` (labels `sub-normalNN`) and 11 `Raw_Signal_Psycophysiological_Insomnia_NN.edf` (labels `sub-insomniaNN`): the same number NN in the two groups is two different people, so the group word is part of the label. No mapping of labels to participants beyond that was added or inferred.
 
 ## What was converted
 - Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
 - EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- The file names carry no task name; the task label `sleep` was taken from the upstream record title ("... psychophysiological insomnia and normal sleep subjects") and the associated paper (overnight sleep recordings). The group (normal sleep or psychophysiological insomnia) is a column of `participants.tsv`.
 
 ## What was left out
 Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
@@ -33,4 +34,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 11 participant(s); 22 EEG recording(s); task(s): normal, signalpsycophysiologicalinsomnia; device (sidecar): n/a; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).
+- 22 participant(s); 22 EEG recording(s); task(s): sleep; device (sidecar): n/a; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).

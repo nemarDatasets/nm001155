@@ -1,12 +1,23 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
+participant_id	group
+sub-insomnia01	psychophysiological insomnia
+sub-insomnia02	psychophysiological insomnia
+sub-insomnia03	psychophysiological insomnia
+sub-insomnia04	psychophysiological insomnia
+sub-insomnia05	psychophysiological insomnia
+sub-insomnia06	psychophysiological insomnia
+sub-insomnia07	psychophysiological insomnia
+sub-insomnia08	psychophysiological insomnia
+sub-insomnia09	psychophysiological insomnia
+sub-insomnia10	psychophysiological insomnia
+sub-insomnia11	psychophysiological insomnia
+sub-normal01	normal sleep
+sub-normal02	normal sleep
+sub-normal03	normal sleep
+sub-normal04	normal sleep
+sub-normal05	normal sleep
+sub-normal06	normal sleep
+sub-normal07	normal sleep
+sub-normal08	normal sleep
+sub-normal09	normal sleep
+sub-normal10	normal sleep
+sub-normal11	normal sleep

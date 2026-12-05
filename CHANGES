@@ -1,3 +1,8 @@
+1.0.2 2026-12-05
+  - subject labels: the normal subject NN and the insomnia patient NN no longer share the label sub-NN (labels now sub-normalNN and sub-insomniaNN, 22 subjects).
+  - task label `sleep` replaces the two group-derived task labels; group added to participants.tsv.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
