@@ -1,3 +1,6 @@
+1.0.4 2026-12-06
+  - Strip trailing URL from EthicsApprovals so string is character-exact against PMC6379573, synchronize sidecar channel counts, and document absence of upstream event annotations in README.
+
 1.0.3 2026-12-06
   - Add verbatim KUMS EthicsApprovals and companion citation (10.4103/jmss.jmss_51_18), normalize author whitespace, populate SOMNOscreen plus sidecar metadata and EDF channel filter fields across all 22 recordings, generate 4-file derivatives/neuralreport QC summary, and update README.
 
