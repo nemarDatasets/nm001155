@@ -1,0 +1,2211 @@
+onset	duration	trial_type	source_file	upstream_value
+0	4	A	Sleep Profile.txt	n/a
+4	3	REM	REM.txt	127
+4	30	Wake	Sleep Profile.txt	n/a
+16	3	REM	REM.txt	161
+25	3	REM	REM.txt	96
+34	3	REM	REM.txt	151
+34	30	Wake	Sleep Profile.txt	n/a
+64	30	Wake	Sleep Profile.txt	n/a
+79	3	REM	REM.txt	55
+94	30	Wake	Sleep Profile.txt	n/a
+100	3	REM	REM.txt	82
+108.246	0.5	Spindle	Spindle  K.txt	500
+108.996	0.5	Spindle	Spindle  K.txt	500
+109	3	REM	REM.txt	120
+111.496	0.75	Spindle	Spindle  K.txt	750
+112	3	REM	REM.txt	58
+115	3	REM	REM.txt	73
+116.246	0.75	Spindle	Spindle  K.txt	750
+121	3	REM	REM.txt	140
+124	3	REM	REM.txt	173
+124	30	Wake	Sleep Profile.txt	n/a
+126.746	1	Spindle	Spindle  K.txt	1000
+128.246	0.75	Spindle	Spindle  K.txt	750
+129.996	0.5	Spindle	Spindle  K.txt	500
+154	30	Wake	Sleep Profile.txt	n/a
+184	30	Wake	Sleep Profile.txt	n/a
+214	30	Wake	Sleep Profile.txt	n/a
+244	30	Stage 1	Sleep Profile.txt	n/a
+274	30	Wake	Sleep Profile.txt	n/a
+304	30	Stage 1	Sleep Profile.txt	n/a
+321.5	3	Arousal EEG	Arousal.txt	3
+334	30	Wake	Sleep Profile.txt	n/a
+364	30	Stage 1	Sleep Profile.txt	n/a
+394	30	Stage 1	Sleep Profile.txt	n/a
+424	30	Stage 1	Sleep Profile.txt	n/a
+454	30	Stage 1	Sleep Profile.txt	n/a
+484	30	Stage 1	Sleep Profile.txt	n/a
+497.5	3.5	Arousal EEG	Arousal.txt	4
+499	3	REM	REM.txt	44
+509	4	Arousal EEG	Arousal.txt	4
+514	30	Stage 1	Sleep Profile.txt	n/a
+544	30	Stage 1	Sleep Profile.txt	n/a
+574	30	Stage 1	Sleep Profile.txt	n/a
+599.996	1	Spindle	Spindle  K.txt	1000
+604	30	Wake	Sleep Profile.txt	n/a
+621.496	0.5	Spindle	Spindle  K.txt	500
+622	3	REM	REM.txt	51
+622.746	0.75	Spindle	Spindle  K.txt	750
+634	30	Stage 1	Sleep Profile.txt	n/a
+652.996	0.5	Spindle	Spindle  K.txt	500
+664	30	Stage 1	Sleep Profile.txt	n/a
+694	30	Stage 1	Sleep Profile.txt	n/a
+724	30	Stage 1	Sleep Profile.txt	n/a
+754	30	Stage 2	Sleep Profile.txt	n/a
+773.496	0.5	Spindle	Spindle  K.txt	500
+784	30	Stage 2	Sleep Profile.txt	n/a
+814	30	Stage 1	Sleep Profile.txt	n/a
+844	30	Stage 1	Sleep Profile.txt	n/a
+874	30	Stage 1	Sleep Profile.txt	n/a
+874.996	0.5	Spindle	Spindle  K.txt	500
+899.5	3.5	Arousal EEG	Arousal.txt	4
+904	30	Stage 1	Sleep Profile.txt	n/a
+918.996	0.5	Spindle	Spindle  K.txt	500
+934	30	Stage 2	Sleep Profile.txt	n/a
+947.746	0.75	Spindle	Spindle  K.txt	750
+948.5	3	Arousal EEG	Arousal.txt	3
+957.746	0.5	Spindle	Spindle  K.txt	500
+964	30	Stage 2	Sleep Profile.txt	n/a
+979.496	0.75	Spindle	Spindle  K.txt	750
+983.996	0.5	Spindle	Spindle  K.txt	500
+993.746	0.5	Spindle	Spindle  K.txt	500
+994	30	Stage 1	Sleep Profile.txt	n/a
+995.496	0.5	Spindle	Spindle  K.txt	500
+1024	30	Stage 2	Sleep Profile.txt	n/a
+1028.5	4.5	Arousal EEG	Arousal.txt	5
+1045.884	0.368	K-Complex	Spindle  K.txt	367
+1054	30	Stage 2	Sleep Profile.txt	n/a
+1084	30	Stage 2	Sleep Profile.txt	n/a
+1084.996	0.5	Spindle	Spindle  K.txt	500
+1101.496	0.5	Spindle	Spindle  K.txt	500
+1113.746	0.5	Spindle	Spindle  K.txt	500
+1114	30	Stage 2	Sleep Profile.txt	n/a
+1144	30	Stage 2	Sleep Profile.txt	n/a
+1157.5	3.5	Arousal EEG	Arousal.txt	4
+1174	30	Stage 3	Sleep Profile.txt	n/a
+1190.746	0.5	Spindle	Spindle  K.txt	500
+1204	30	Stage 2	Sleep Profile.txt	n/a
+1234	30	Stage 3	Sleep Profile.txt	n/a
+1264	30	Stage 3	Sleep Profile.txt	n/a
+1267.496	0.75	Spindle	Spindle  K.txt	750
+1294	30	Stage 3	Sleep Profile.txt	n/a
+1304	3	Arousal EEG	Arousal.txt	3
+1324	30	Stage 3	Sleep Profile.txt	n/a
+1354	30	Stage 3	Sleep Profile.txt	n/a
+1384	30	Stage 3	Sleep Profile.txt	n/a
+1414	30	Stage 3	Sleep Profile.txt	n/a
+1427.111	0.559	K-Complex	Spindle  K.txt	559
+1430.746	0.5	Spindle	Spindle  K.txt	500
+1435.996	0.75	Spindle	Spindle  K.txt	750
+1440	3.5	Arousal EEG	Arousal.txt	4
+1444	30	Stage 3	Sleep Profile.txt	n/a
+1460	4	Arousal EEG	Arousal.txt	4
+1474	30	Stage 3	Sleep Profile.txt	n/a
+1504	30	Stage 3	Sleep Profile.txt	n/a
+1532.246	0.5	Spindle	Spindle  K.txt	500
+1534	30	Stage 3	Sleep Profile.txt	n/a
+1557.996	1.25	Spindle	Spindle  K.txt	1250
+1564	30	Stage 3	Sleep Profile.txt	n/a
+1594	30	Stage 3	Sleep Profile.txt	n/a
+1624	30	Stage 3	Sleep Profile.txt	n/a
+1654	30	Stage 3	Sleep Profile.txt	n/a
+1672.5	3	Arousal EEG	Arousal.txt	3
+1680.5	3.5	Arousal EEG	Arousal.txt	4
+1684	30	Stage 3	Sleep Profile.txt	n/a
+1714	30	Stage 3	Sleep Profile.txt	n/a
+1744	30	Stage 3	Sleep Profile.txt	n/a
+1757	3.5	Arousal EEG	Arousal.txt	4
+1774	30	Stage 3	Sleep Profile.txt	n/a
+1804	30	Stage 3	Sleep Profile.txt	n/a
+1834	30	Stage 3	Sleep Profile.txt	n/a
+1864	30	Stage 3	Sleep Profile.txt	n/a
+1894	30	Stage 3	Sleep Profile.txt	n/a
+1924	30	Stage 3	Sleep Profile.txt	n/a
+1954	30	Stage 3	Sleep Profile.txt	n/a
+1984	30	Stage 3	Sleep Profile.txt	n/a
+2014	30	Stage 3	Sleep Profile.txt	n/a
+2044	30	Stage 3	Sleep Profile.txt	n/a
+2074	30	Stage 3	Sleep Profile.txt	n/a
+2089.746	0.5	Spindle	Spindle  K.txt	500
+2104	30	Stage 3	Sleep Profile.txt	n/a
+2111.996	0.5	Spindle	Spindle  K.txt	500
+2134	30	Stage 3	Sleep Profile.txt	n/a
+2164	30	Stage 3	Sleep Profile.txt	n/a
+2194	30	Stage 3	Sleep Profile.txt	n/a
+2206.5	3	Arousal EEG	Arousal.txt	3
+2224	30	Stage 3	Sleep Profile.txt	n/a
+2254	30	Stage 3	Sleep Profile.txt	n/a
+2284	30	Stage 3	Sleep Profile.txt	n/a
+2314	30	Stage 3	Sleep Profile.txt	n/a
+2344	30	Stage 3	Sleep Profile.txt	n/a
+2374	30	Stage 3	Sleep Profile.txt	n/a
+2404	30	Stage 3	Sleep Profile.txt	n/a
+2434	30	Stage 3	Sleep Profile.txt	n/a
+2460.996	0.75	Spindle	Spindle  K.txt	750
+2462.746	0.5	Spindle	Spindle  K.txt	500
+2464	30	Stage 3	Sleep Profile.txt	n/a
+2494	30	Stage 3	Sleep Profile.txt	n/a
+2496.496	0.5	Spindle	Spindle  K.txt	500
+2524	30	Stage 3	Sleep Profile.txt	n/a
+2554	30	Stage 3	Sleep Profile.txt	n/a
+2584	30	Stage 3	Sleep Profile.txt	n/a
+2614	30	Stage 3	Sleep Profile.txt	n/a
+2644	30	Stage 3	Sleep Profile.txt	n/a
+2674	30	Stage 3	Sleep Profile.txt	n/a
+2704	30	Stage 3	Sleep Profile.txt	n/a
+2734	30	Stage 3	Sleep Profile.txt	n/a
+2747.996	0.5	Spindle	Spindle  K.txt	500
+2764	30	Stage 3	Sleep Profile.txt	n/a
+2778.996	0.5	Spindle	Spindle  K.txt	500
+2794	30	Stage 3	Sleep Profile.txt	n/a
+2795.5	3.5	Arousal EEG	Arousal.txt	4
+2824	30	Stage 3	Sleep Profile.txt	n/a
+2854	30	Stage 3	Sleep Profile.txt	n/a
+2867.996	0.5	Spindle	Spindle  K.txt	500
+2884	30	Stage 3	Sleep Profile.txt	n/a
+2914	30	Stage 3	Sleep Profile.txt	n/a
+2944	30	Stage 3	Sleep Profile.txt	n/a
+2974	30	Stage 3	Sleep Profile.txt	n/a
+3004	30	Stage 3	Sleep Profile.txt	n/a
+3034	30	Stage 3	Sleep Profile.txt	n/a
+3035.246	0.5	Spindle	Spindle  K.txt	500
+3064	30	Stage 3	Sleep Profile.txt	n/a
+3076.5	3	Arousal EEG	Arousal.txt	3
+3094	30	Stage 3	Sleep Profile.txt	n/a
+3097.5	3.5	Arousal EEG	Arousal.txt	4
+3124	30	Stage 3	Sleep Profile.txt	n/a
+3152.246	0.5	Spindle	Spindle  K.txt	500
+3154	30	Stage 3	Sleep Profile.txt	n/a
+3170	4	Arousal EEG	Arousal.txt	4
+3184	30	Stage 2	Sleep Profile.txt	n/a
+3192.5	3	Arousal EEG	Arousal.txt	3
+3214	30	Stage 3	Sleep Profile.txt	n/a
+3244	30	Stage 3	Sleep Profile.txt	n/a
+3247.996	0.5	Spindle	Spindle  K.txt	500
+3274	30	Stage 3	Sleep Profile.txt	n/a
+3293.746	0.5	Spindle	Spindle  K.txt	500
+3294.5	4	Arousal EEG	Arousal.txt	4
+3304	30	Stage 3	Sleep Profile.txt	n/a
+3318.496	0.75	Spindle	Spindle  K.txt	750
+3328.031	3.317	Arousal EMG	Arousal.txt	3
+3334	30	Stage 3	Sleep Profile.txt	n/a
+3346.246	0.75	Spindle	Spindle  K.txt	750
+3364	30	Stage 3	Sleep Profile.txt	n/a
+3374	3.5	Arousal EEG	Arousal.txt	4
+3379	3	Arousal EEG	Arousal.txt	3
+3386.746	0.75	Spindle	Spindle  K.txt	750
+3394	30	Stage 2	Sleep Profile.txt	n/a
+3424	30	Stage 3	Sleep Profile.txt	n/a
+3426.246	0.5	Spindle	Spindle  K.txt	500
+3431	3	Arousal EEG	Arousal.txt	3
+3454	30	Stage 1	Sleep Profile.txt	n/a
+3454.5	4	Arousal EEG	Arousal.txt	4
+3484	30	Stage 3	Sleep Profile.txt	n/a
+3486.701	0.336	K-Complex	Spindle  K.txt	336
+3508.246	0.5	Spindle	Spindle  K.txt	500
+3511.496	0.5	Spindle	Spindle  K.txt	500
+3514	30	Stage 2	Sleep Profile.txt	n/a
+3530.246	0.5	Spindle	Spindle  K.txt	500
+3544	30	Stage 3	Sleep Profile.txt	n/a
+3574	30	Stage 3	Sleep Profile.txt	n/a
+3604	30	Stage 2	Sleep Profile.txt	n/a
+3614.746	0.5	Spindle	Spindle  K.txt	500
+3634	30	Stage 2	Sleep Profile.txt	n/a
+3664	30	Stage 2	Sleep Profile.txt	n/a
+3665.996	0.75	Spindle	Spindle  K.txt	750
+3694	30	Stage 2	Sleep Profile.txt	n/a
+3706.246	0.5	Spindle	Spindle  K.txt	500
+3709.996	0.5	Spindle	Spindle  K.txt	500
+3718.996	0.5	Spindle	Spindle  K.txt	500
+3724	30	Stage 2	Sleep Profile.txt	n/a
+3724.996	0.75	Spindle	Spindle  K.txt	750
+3751.5	3.5	Arousal EEG	Arousal.txt	4
+3754	30	Stage 2	Sleep Profile.txt	n/a
+3760.246	0.5	Spindle	Spindle  K.txt	500
+3764.746	0.5	Spindle	Spindle  K.txt	500
+3784	30	Stage 2	Sleep Profile.txt	n/a
+3787.746	0.5	Spindle	Spindle  K.txt	500
+3814	30	Stage 2	Sleep Profile.txt	n/a
+3814.496	0.75	Spindle	Spindle  K.txt	750
+3844	30	Stage 1	Sleep Profile.txt	n/a
+3844.246	0.5	Spindle	Spindle  K.txt	500
+3847.859	3.133	Arousal EMG	Arousal.txt	3
+3874	30	Stage 2	Sleep Profile.txt	n/a
+3898.5	3	Arousal EEG	Arousal.txt	3
+3904	30	Stage 2	Sleep Profile.txt	n/a
+3922.77	7.003	Arousal EMG	Arousal.txt	7
+3923.746	0.75	Spindle	Spindle  K.txt	750
+3934	30	Stage 1	Sleep Profile.txt	n/a
+3937.5	3	Arousal EEG	Arousal.txt	3
+3949.746	0.5	Spindle	Spindle  K.txt	500
+3958	3.5	Arousal EEG	Arousal.txt	4
+3964	30	Stage 2	Sleep Profile.txt	n/a
+3971	3.5	Arousal EEG	Arousal.txt	4
+3994	30	Stage 2	Sleep Profile.txt	n/a
+4002.727	4.175	Arousal EMG	Arousal.txt	4
+4024	30	Stage 2	Sleep Profile.txt	n/a
+4045.496	0.5	Spindle	Spindle  K.txt	500
+4054	3	REM	REM.txt	41
+4054	30	Rem	Sleep Profile.txt	n/a
+4069.66	3.004	Arousal EMG	Arousal.txt	3
+4084	30	Rem	Sleep Profile.txt	n/a
+4114	30	Rem	Sleep Profile.txt	n/a
+4117.5	3.5	Arousal EEG	Arousal.txt	4
+4134.246	0.5	Spindle	Spindle  K.txt	500
+4139.746	0.5	Spindle	Spindle  K.txt	500
+4144	30	Rem	Sleep Profile.txt	n/a
+4149.996	0.75	Spindle	Spindle  K.txt	750
+4152.5	3	Arousal EEG	Arousal.txt	3
+4174	30	Rem	Sleep Profile.txt	n/a
+4176.246	0.5	Spindle	Spindle  K.txt	500
+4180	3	REM	REM.txt	90
+4204	30	Rem	Sleep Profile.txt	n/a
+4234	30	Rem	Sleep Profile.txt	n/a
+4241	3	Arousal EEG	Arousal.txt	3
+4246	3	REM	REM.txt	49
+4264	30	Rem	Sleep Profile.txt	n/a
+4273	3	REM	REM.txt	71
+4294	30	Stage 2	Sleep Profile.txt	n/a
+4324	30	Stage 1	Sleep Profile.txt	n/a
+4354	30	Stage 1	Sleep Profile.txt	n/a
+4379.496	0.5	Spindle	Spindle  K.txt	500
+4384	30	Stage 1	Sleep Profile.txt	n/a
+4410.996	0.5	Spindle	Spindle  K.txt	500
+4414	30	Stage 2	Sleep Profile.txt	n/a
+4418.746	0.5	Spindle	Spindle  K.txt	500
+4444	30	Stage 1	Sleep Profile.txt	n/a
+4456.746	1	Spindle	Spindle  K.txt	1000
+4474	3	REM	REM.txt	86
+4474	30	Stage 2	Sleep Profile.txt	n/a
+4476.746	1.5	Spindle	Spindle  K.txt	1500
+4483.57	4.344	Arousal EMG	Arousal.txt	4
+4488.996	0.5	Spindle	Spindle  K.txt	500
+4504	30	Stage 1	Sleep Profile.txt	n/a
+4504.75	3.047	Arousal EMG	Arousal.txt	3
+4505.496	1	Spindle	Spindle  K.txt	1000
+4534	30	Stage 1	Sleep Profile.txt	n/a
+4550.996	0.5	Spindle	Spindle  K.txt	500
+4561.5	3	Arousal EEG	Arousal.txt	3
+4564	30	Stage 2	Sleep Profile.txt	n/a
+4589	3	Arousal EEG	Arousal.txt	3
+4594	30	Stage 2	Sleep Profile.txt	n/a
+4595.5	3	Arousal EEG	Arousal.txt	3
+4606.586	9.891	Arousal EMG	Arousal.txt	10
+4624	30	Stage 2	Sleep Profile.txt	n/a
+4654	30	Stage 2	Sleep Profile.txt	n/a
+4665.5	3	Arousal EEG	Arousal.txt	3
+4684	30	Stage 2	Sleep Profile.txt	n/a
+4689.496	0.75	Spindle	Spindle  K.txt	750
+4699.996	0.5	Spindle	Spindle  K.txt	500
+4704	3	Arousal EEG	Arousal.txt	3
+4709.246	0.5	Spindle	Spindle  K.txt	500
+4714	30	Stage 2	Sleep Profile.txt	n/a
+4721.246	0.5	Spindle	Spindle  K.txt	500
+4744	30	Stage 2	Sleep Profile.txt	n/a
+4765.996	0.75	Spindle	Spindle  K.txt	750
+4774	30	Stage 2	Sleep Profile.txt	n/a
+4774.746	0.75	Spindle	Spindle  K.txt	750
+4798.996	0.5	Spindle	Spindle  K.txt	500
+4800.996	0.75	Spindle	Spindle  K.txt	750
+4804	30	Stage 2	Sleep Profile.txt	n/a
+4805.496	0.5	Spindle	Spindle  K.txt	500
+4809.746	0.5	Spindle	Spindle  K.txt	500
+4821.746	0.75	Spindle	Spindle  K.txt	750
+4825.246	0.5	Spindle	Spindle  K.txt	500
+4834	30	Stage 2	Sleep Profile.txt	n/a
+4844.996	1.5	Spindle	Spindle  K.txt	1500
+4854	3	Arousal EEG	Arousal.txt	3
+4864	30	Stage 2	Sleep Profile.txt	n/a
+4883.246	0.5	Spindle	Spindle  K.txt	500
+4893.996	0.75	Spindle	Spindle  K.txt	750
+4894	30	Stage 2	Sleep Profile.txt	n/a
+4897.5	3	Arousal EEG	Arousal.txt	3
+4898.496	0.5	Spindle	Spindle  K.txt	500
+4907.246	0.75	Spindle	Spindle  K.txt	750
+4913.996	0.5	Spindle	Spindle  K.txt	500
+4914.5	5	Arousal EEG	Arousal.txt	5
+4924	30	Stage 2	Sleep Profile.txt	n/a
+4953	3	Arousal EEG	Arousal.txt	3
+4954	30	Stage 2	Sleep Profile.txt	n/a
+4984	30	Stage 2	Sleep Profile.txt	n/a
+5007.746	0.75	Spindle	Spindle  K.txt	750
+5012.5	3	Arousal EEG	Arousal.txt	3
+5014	30	Stage 2	Sleep Profile.txt	n/a
+5018.996	0.5	Spindle	Spindle  K.txt	500
+5022.746	0.5	Spindle	Spindle  K.txt	500
+5030.746	0.75	Spindle	Spindle  K.txt	750
+5044	30	Stage 2	Sleep Profile.txt	n/a
+5046.795	0.451	K-Complex	Spindle  K.txt	492
+5047.246	0.5	Spindle	Spindle  K.txt	500
+5070.996	0.5	Spindle	Spindle  K.txt	500
+5074	30	Stage 2	Sleep Profile.txt	n/a
+5092.746	0.5	Spindle	Spindle  K.txt	500
+5104	30	Stage 3	Sleep Profile.txt	n/a
+5120.996	0.5	Spindle	Spindle  K.txt	500
+5129.246	0.5	Spindle	Spindle  K.txt	500
+5134	30	Stage 3	Sleep Profile.txt	n/a
+5137.746	0.5	Spindle	Spindle  K.txt	500
+5164	30	Stage 3	Sleep Profile.txt	n/a
+5168.496	0.5	Spindle	Spindle  K.txt	500
+5194	30	Stage 3	Sleep Profile.txt	n/a
+5197.246	0.5	Spindle	Spindle  K.txt	500
+5213.357	0.411	K-Complex	Spindle  K.txt	410
+5224	30	Stage 3	Sleep Profile.txt	n/a
+5254	30	Stage 3	Sleep Profile.txt	n/a
+5270.996	0.5	Spindle	Spindle  K.txt	500
+5284	30	Stage 3	Sleep Profile.txt	n/a
+5314	30	Stage 3	Sleep Profile.txt	n/a
+5344	30	Stage 3	Sleep Profile.txt	n/a
+5374	30	Stage 3	Sleep Profile.txt	n/a
+5375.246	0.5	Spindle	Spindle  K.txt	500
+5404	30	Stage 3	Sleep Profile.txt	n/a
+5426.246	0.5	Spindle	Spindle  K.txt	500
+5434	30	Stage 3	Sleep Profile.txt	n/a
+5464	30	Stage 3	Sleep Profile.txt	n/a
+5494	30	Stage 3	Sleep Profile.txt	n/a
+5520.5	3	Arousal EEG	Arousal.txt	3
+5524	30	Stage 3	Sleep Profile.txt	n/a
+5554	30	Stage 3	Sleep Profile.txt	n/a
+5571.746	0.5	Spindle	Spindle  K.txt	500
+5584	30	Stage 3	Sleep Profile.txt	n/a
+5586.996	0.5	Spindle	Spindle  K.txt	500
+5613.496	0.5	Spindle	Spindle  K.txt	500
+5614	30	Stage 3	Sleep Profile.txt	n/a
+5629.496	0.5	Spindle	Spindle  K.txt	500
+5644	30	Stage 3	Sleep Profile.txt	n/a
+5674	30	Stage 3	Sleep Profile.txt	n/a
+5680.246	0.5	Spindle	Spindle  K.txt	500
+5683.996	0.75	Spindle	Spindle  K.txt	750
+5701.496	0.5	Spindle	Spindle  K.txt	500
+5704	30	Stage 3	Sleep Profile.txt	n/a
+5734	30	Stage 3	Sleep Profile.txt	n/a
+5764	30	Stage 3	Sleep Profile.txt	n/a
+5790.746	0.5	Spindle	Spindle  K.txt	500
+5794	30	Stage 3	Sleep Profile.txt	n/a
+5824	30	Stage 3	Sleep Profile.txt	n/a
+5838.496	0.5	Spindle	Spindle  K.txt	500
+5844.5	3	Arousal EEG	Arousal.txt	3
+5854	30	Stage 3	Sleep Profile.txt	n/a
+5884	30	Stage 3	Sleep Profile.txt	n/a
+5897.746	0.5	Spindle	Spindle  K.txt	500
+5914	30	Stage 3	Sleep Profile.txt	n/a
+5944	30	Stage 3	Sleep Profile.txt	n/a
+5947.496	0.5	Spindle	Spindle  K.txt	500
+5972.746	0.5	Spindle	Spindle  K.txt	500
+5974	30	Stage 3	Sleep Profile.txt	n/a
+6001.246	0.75	Spindle	Spindle  K.txt	750
+6004	30	Stage 3	Sleep Profile.txt	n/a
+6034	30	Stage 3	Sleep Profile.txt	n/a
+6064	30	Stage 3	Sleep Profile.txt	n/a
+6094	30	Stage 3	Sleep Profile.txt	n/a
+6124	30	Stage 3	Sleep Profile.txt	n/a
+6154	30	Stage 3	Sleep Profile.txt	n/a
+6175.746	0.5	Spindle	Spindle  K.txt	500
+6179.496	1.75	Spindle	Spindle  K.txt	1750
+6182.246	0.75	Spindle	Spindle  K.txt	750
+6184	30	Stage 3	Sleep Profile.txt	n/a
+6202.687	3.817	Arousal EMG	Arousal.txt	4
+6208.434	8.898	Arousal EMG	Arousal.txt	9
+6214	30	Stage 3	Sleep Profile.txt	n/a
+6225.496	0.5	Spindle	Spindle  K.txt	500
+6240.5	3.5	Arousal EEG	Arousal.txt	4
+6244	30	Stage 1	Sleep Profile.txt	n/a
+6253.234	0.403	Blink	REM.txt	338
+6253.996	1	Spindle	Spindle  K.txt	1000
+6274	30	Stage 3	Sleep Profile.txt	n/a
+6304	30	Stage 3	Sleep Profile.txt	n/a
+6330.496	0.75	Spindle	Spindle  K.txt	750
+6334	30	Stage 2	Sleep Profile.txt	n/a
+6364	30	Stage 2	Sleep Profile.txt	n/a
+6394	30	Stage 2	Sleep Profile.txt	n/a
+6404.246	0.75	Spindle	Spindle  K.txt	750
+6408.996	0.5	Spindle	Spindle  K.txt	500
+6424	30	Stage 2	Sleep Profile.txt	n/a
+6443.246	0.5	Spindle	Spindle  K.txt	500
+6454	30	Stage 1	Sleep Profile.txt	n/a
+6484	30	Stage 1	Sleep Profile.txt	n/a
+6484.246	0.5	Spindle	Spindle  K.txt	500
+6492	3	Arousal EEG	Arousal.txt	3
+6514	30	Stage 2	Sleep Profile.txt	n/a
+6526.746	0.5	Spindle	Spindle  K.txt	500
+6527.5	4	Arousal EEG	Arousal.txt	4
+6538.246	0.75	Spindle	Spindle  K.txt	750
+6544	30	Stage 1	Sleep Profile.txt	n/a
+6550.5	3	Arousal EEG	Arousal.txt	3
+6566.996	0.75	Spindle	Spindle  K.txt	750
+6574	30	Stage 3	Sleep Profile.txt	n/a
+6591.996	0.5	Spindle	Spindle  K.txt	500
+6604	30	Stage 2	Sleep Profile.txt	n/a
+6604.5	4	Arousal EEG	Arousal.txt	4
+6621.246	0.5	Spindle	Spindle  K.txt	500
+6634	30	Stage 3	Sleep Profile.txt	n/a
+6649.996	0.5	Spindle	Spindle  K.txt	500
+6651.5	4	Arousal EEG	Arousal.txt	4
+6656.996	0.5	Spindle	Spindle  K.txt	500
+6664	30	Stage 3	Sleep Profile.txt	n/a
+6680.246	0.75	Spindle	Spindle  K.txt	750
+6694	30	Stage 3	Sleep Profile.txt	n/a
+6704.5	3	Arousal EEG	Arousal.txt	3
+6710.748	0.352	K-Complex	Spindle  K.txt	352
+6724	30	Stage 3	Sleep Profile.txt	n/a
+6754	30	Stage 3	Sleep Profile.txt	n/a
+6784	30	Stage 3	Sleep Profile.txt	n/a
+6814	30	Stage 3	Sleep Profile.txt	n/a
+6824.5	3.5	Arousal EEG	Arousal.txt	4
+6837.246	0.5	Spindle	Spindle  K.txt	500
+6844	30	Stage 3	Sleep Profile.txt	n/a
+6861.746	0.5	Spindle	Spindle  K.txt	500
+6874	30	Stage 3	Sleep Profile.txt	n/a
+6904	30	Stage 3	Sleep Profile.txt	n/a
+6934	30	Stage 3	Sleep Profile.txt	n/a
+6943.5	4	Arousal EEG	Arousal.txt	4
+6964	30	Stage 3	Sleep Profile.txt	n/a
+6989.496	0.5	Spindle	Spindle  K.txt	500
+6994	30	Stage 3	Sleep Profile.txt	n/a
+7024	30	Stage 3	Sleep Profile.txt	n/a
+7040	3.5	Arousal EEG	Arousal.txt	4
+7046.746	0.5	Spindle	Spindle  K.txt	500
+7054	30	Stage 3	Sleep Profile.txt	n/a
+7084	30	Stage 3	Sleep Profile.txt	n/a
+7114	30	Stage 3	Sleep Profile.txt	n/a
+7144	30	Stage 3	Sleep Profile.txt	n/a
+7169.996	0.5	Spindle	Spindle  K.txt	500
+7174	30	Stage 3	Sleep Profile.txt	n/a
+7200.746	0.5	Spindle	Spindle  K.txt	500
+7204	30	Movement	Sleep Profile.txt	n/a
+7234	30	Stage 2	Sleep Profile.txt	n/a
+7242.496	0.5	Spindle	Spindle  K.txt	500
+7264	30	Stage 3	Sleep Profile.txt	n/a
+7281.5	4	Arousal EEG	Arousal.txt	4
+7294	30	Stage 3	Sleep Profile.txt	n/a
+7313.996	0.5	Spindle	Spindle  K.txt	500
+7324	30	Stage 3	Sleep Profile.txt	n/a
+7325.246	0.5	Spindle	Spindle  K.txt	500
+7349	3	Arousal EEG	Arousal.txt	3
+7354	30	Stage 3	Sleep Profile.txt	n/a
+7357.246	0.75	Spindle	Spindle  K.txt	750
+7382.246	0.5	Spindle	Spindle  K.txt	500
+7384	30	Stage 2	Sleep Profile.txt	n/a
+7390.746	0.75	Spindle	Spindle  K.txt	750
+7414	30	Stage 3	Sleep Profile.txt	n/a
+7417.246	0.75	Spindle	Spindle  K.txt	750
+7421.5	3	Arousal EEG	Arousal.txt	3
+7431	3	Arousal EEG	Arousal.txt	3
+7444	30	Stage 3	Sleep Profile.txt	n/a
+7454.996	0.75	Spindle	Spindle  K.txt	750
+7474	30	Stage 3	Sleep Profile.txt	n/a
+7474.246	0.5	Spindle	Spindle  K.txt	500
+7504	30	Stage 3	Sleep Profile.txt	n/a
+7507.496	0.75	Spindle	Spindle  K.txt	750
+7516.996	0.5	Spindle	Spindle  K.txt	500
+7534	30	Stage 3	Sleep Profile.txt	n/a
+7546.746	0.75	Spindle	Spindle  K.txt	750
+7558.746	0.75	Spindle	Spindle  K.txt	750
+7564	30	Stage 2	Sleep Profile.txt	n/a
+7566.746	0.75	Spindle	Spindle  K.txt	750
+7569.5	4.5	Arousal EEG	Arousal.txt	5
+7580.996	0.75	Spindle	Spindle  K.txt	750
+7594	30	Stage 2	Sleep Profile.txt	n/a
+7606.496	0.5	Spindle	Spindle  K.txt	500
+7624	30	Stage 2	Sleep Profile.txt	n/a
+7638.123	0.305	K-Complex	Spindle  K.txt	305
+7651.246	0.5	Spindle	Spindle  K.txt	500
+7654	30	Stage 2	Sleep Profile.txt	n/a
+7684	30	Stage 3	Sleep Profile.txt	n/a
+7704.5	4.5	Arousal EEG	Arousal.txt	5
+7714	30	Stage 3	Sleep Profile.txt	n/a
+7723	3	Arousal EEG	Arousal.txt	3
+7744	30	Stage 3	Sleep Profile.txt	n/a
+7763.5	3	Arousal EEG	Arousal.txt	3
+7774	30	Stage 2	Sleep Profile.txt	n/a
+7782.746	0.5	Spindle	Spindle  K.txt	500
+7802.496	0.75	Spindle	Spindle  K.txt	750
+7804	30	Stage 2	Sleep Profile.txt	n/a
+7812.5	4	Arousal EEG	Arousal.txt	4
+7813.496	0.5	Spindle	Spindle  K.txt	500
+7823	3.5	Arousal EEG	Arousal.txt	4
+7834	30	Stage 2	Sleep Profile.txt	n/a
+7835.996	0.5	Spindle	Spindle  K.txt	500
+7854.996	0.75	Spindle	Spindle  K.txt	750
+7864	30	Stage 3	Sleep Profile.txt	n/a
+7885.746	0.5	Spindle	Spindle  K.txt	500
+7894	30	Stage 2	Sleep Profile.txt	n/a
+7921.246	0.5	Spindle	Spindle  K.txt	500
+7924	30	Stage 2	Sleep Profile.txt	n/a
+7936.246	0.5	Spindle	Spindle  K.txt	500
+7952.496	0.5	Spindle	Spindle  K.txt	500
+7954	30	Stage 3	Sleep Profile.txt	n/a
+7984	30	Stage 3	Sleep Profile.txt	n/a
+7996.246	0.75	Spindle	Spindle  K.txt	750
+8001.746	0.5	Spindle	Spindle  K.txt	500
+8012.246	0.75	Spindle	Spindle  K.txt	750
+8014	30	Stage 3	Sleep Profile.txt	n/a
+8044	30	Stage 2	Sleep Profile.txt	n/a
+8068.996	0.5	Spindle	Spindle  K.txt	500
+8073.996	0.5	Spindle	Spindle  K.txt	500
+8074	30	Stage 3	Sleep Profile.txt	n/a
+8089.496	0.75	Spindle	Spindle  K.txt	750
+8093.746	0.5	Spindle	Spindle  K.txt	500
+8102.496	0.5	Spindle	Spindle  K.txt	500
+8104	30	Stage 3	Sleep Profile.txt	n/a
+8109.996	0.5	Spindle	Spindle  K.txt	500
+8134	30	Stage 3	Sleep Profile.txt	n/a
+8152.496	0.5	Spindle	Spindle  K.txt	500
+8164	30	Stage 3	Sleep Profile.txt	n/a
+8194	30	Stage 3	Sleep Profile.txt	n/a
+8203.5	3	Arousal EEG	Arousal.txt	3
+8219.746	0.5	Spindle	Spindle  K.txt	500
+8224	30	Stage 3	Sleep Profile.txt	n/a
+8233	3	REM	REM.txt	54
+8254	30	Stage 2	Sleep Profile.txt	n/a
+8284	30	Stage 2	Sleep Profile.txt	n/a
+8286.496	0.5	Spindle	Spindle  K.txt	500
+8292.246	0.5	Spindle	Spindle  K.txt	500
+8296.246	0.5	Spindle	Spindle  K.txt	500
+8314	30	Stage 2	Sleep Profile.txt	n/a
+8315.496	0.5	Spindle	Spindle  K.txt	500
+8325.5	3.5	Arousal EEG	Arousal.txt	4
+8331.496	0.75	Spindle	Spindle  K.txt	750
+8342.496	0.5	Spindle	Spindle  K.txt	500
+8344	30	Stage 3	Sleep Profile.txt	n/a
+8374	30	Stage 3	Sleep Profile.txt	n/a
+8404	30	Stage 2	Sleep Profile.txt	n/a
+8407.246	1	Spindle	Spindle  K.txt	1000
+8411.5	4	Arousal EEG	Arousal.txt	4
+8423.746	0.5	Spindle	Spindle  K.txt	500
+8434	30	Stage 3	Sleep Profile.txt	n/a
+8442.746	0.5	Spindle	Spindle  K.txt	500
+8456.496	0.5	Spindle	Spindle  K.txt	500
+8464	30	Stage 3	Sleep Profile.txt	n/a
+8464.746	0.75	Spindle	Spindle  K.txt	750
+8470	3	REM	REM.txt	47
+8492.996	0.5	Spindle	Spindle  K.txt	500
+8494	30	Stage 2	Sleep Profile.txt	n/a
+8524	30	Stage 3	Sleep Profile.txt	n/a
+8554	30	Stage 1	Sleep Profile.txt	n/a
+8584	30	Stage 2	Sleep Profile.txt	n/a
+8592.746	0.75	Spindle	Spindle  K.txt	750
+8601.746	0.5	Spindle	Spindle  K.txt	500
+8614	30	Stage 3	Sleep Profile.txt	n/a
+8631.746	0.5	Spindle	Spindle  K.txt	500
+8644	30	Stage 2	Sleep Profile.txt	n/a
+8655.996	0.5	Spindle	Spindle  K.txt	500
+8670.5	5	Arousal EEG	Arousal.txt	5
+8674	30	Stage 3	Sleep Profile.txt	n/a
+8697.5	3	Arousal EEG	Arousal.txt	3
+8704	30	Stage 2	Sleep Profile.txt	n/a
+8734	30	Stage 3	Sleep Profile.txt	n/a
+8741.31	0.329	K-Complex	Spindle  K.txt	328
+8764	30	Stage 1	Sleep Profile.txt	n/a
+8789.996	0.5	Spindle	Spindle  K.txt	500
+8794	30	Stage 3	Sleep Profile.txt	n/a
+8800.996	0.5	Spindle	Spindle  K.txt	500
+8803.941	3.364	Arousal EMG	Arousal.txt	3
+8824	30	Stage 3	Sleep Profile.txt	n/a
+8854	30	Stage 3	Sleep Profile.txt	n/a
+8875.996	0.5	Spindle	Spindle  K.txt	500
+8884	30	Stage 2	Sleep Profile.txt	n/a
+8895.996	0.5	Spindle	Spindle  K.txt	500
+8898.996	0.5	Spindle	Spindle  K.txt	500
+8908.496	0.5	Spindle	Spindle  K.txt	500
+8910.529	0.395	K-Complex	Spindle  K.txt	395
+8914	30	Stage 2	Sleep Profile.txt	n/a
+8929.246	0.5	Spindle	Spindle  K.txt	500
+8938.746	0.75	Spindle	Spindle  K.txt	750
+8944	30	Stage 2	Sleep Profile.txt	n/a
+8949.746	0.5	Spindle	Spindle  K.txt	500
+8956.746	1.5	Spindle	Spindle  K.txt	1500
+8959.496	0.5	Spindle	Spindle  K.txt	500
+8974	30	Stage 2	Sleep Profile.txt	n/a
+9004	30	Stage 2	Sleep Profile.txt	n/a
+9017.746	0.5	Spindle	Spindle  K.txt	500
+9034	30	Stage 2	Sleep Profile.txt	n/a
+9045.246	0.5	Spindle	Spindle  K.txt	500
+9058.5	3	Arousal EEG	Arousal.txt	3
+9064	30	Stage 2	Sleep Profile.txt	n/a
+9094	30	Stage 3	Sleep Profile.txt	n/a
+9095.5	3	Arousal EEG	Arousal.txt	3
+9124	30	Stage 3	Sleep Profile.txt	n/a
+9125.246	0.5	Spindle	Spindle  K.txt	500
+9127.746	0.5	Spindle	Spindle  K.txt	500
+9142.379	3.101	Arousal EMG	Arousal.txt	3
+9152.746	0.5	Spindle	Spindle  K.txt	500
+9154	30	Stage 3	Sleep Profile.txt	n/a
+9184	30	Stage 2	Sleep Profile.txt	n/a
+9193.746	0.5	Spindle	Spindle  K.txt	500
+9210.746	0.5	Spindle	Spindle  K.txt	500
+9211.5	3	Arousal EEG	Arousal.txt	3
+9214	30	Stage 2	Sleep Profile.txt	n/a
+9228.496	0.75	Spindle	Spindle  K.txt	750
+9236.996	0.5	Spindle	Spindle  K.txt	500
+9239.996	1	Spindle	Spindle  K.txt	1000
+9244	30	Stage 3	Sleep Profile.txt	n/a
+9244.996	0.5	Spindle	Spindle  K.txt	500
+9247.613	5.625	Arousal EMG	Arousal.txt	6
+9256.496	0.5	Spindle	Spindle  K.txt	500
+9274	30	Stage 3	Sleep Profile.txt	n/a
+9289.996	0.75	Spindle	Spindle  K.txt	750
+9304	30	Stage 3	Sleep Profile.txt	n/a
+9334	30	Stage 3	Sleep Profile.txt	n/a
+9356.996	1	Spindle	Spindle  K.txt	1000
+9363.746	0.5	Spindle	Spindle  K.txt	500
+9364	30	Stage 3	Sleep Profile.txt	n/a
+9394	30	Stage 3	Sleep Profile.txt	n/a
+9405.496	0.5	Spindle	Spindle  K.txt	500
+9422.496	0.5	Spindle	Spindle  K.txt	500
+9424	30	Stage 3	Sleep Profile.txt	n/a
+9443.996	0.5	Spindle	Spindle  K.txt	500
+9454	30	Stage 3	Sleep Profile.txt	n/a
+9461.746	0.5	Spindle	Spindle  K.txt	500
+9476.496	1	Spindle	Spindle  K.txt	1000
+9484	30	Stage 2	Sleep Profile.txt	n/a
+9497.996	0.5	Spindle	Spindle  K.txt	500
+9501.496	1	Spindle	Spindle  K.txt	1000
+9507.496	0.5	Spindle	Spindle  K.txt	500
+9511.746	0.5	Spindle	Spindle  K.txt	500
+9514	30	Stage 3	Sleep Profile.txt	n/a
+9520.246	0.5	Spindle	Spindle  K.txt	500
+9540.746	0.75	Spindle	Spindle  K.txt	750
+9544	30	Stage 3	Sleep Profile.txt	n/a
+9550.746	0.5	Spindle	Spindle  K.txt	500
+9556	3	Arousal EEG	Arousal.txt	3
+9574	30	Stage 3	Sleep Profile.txt	n/a
+9575.996	0.5	Spindle	Spindle  K.txt	500
+9595.996	0.5	Spindle	Spindle  K.txt	500
+9604	30	Stage 2	Sleep Profile.txt	n/a
+9607.246	0.5	Spindle	Spindle  K.txt	500
+9608	3.5	Arousal EEG	Arousal.txt	4
+9629.496	0.5	Spindle	Spindle  K.txt	500
+9634	30	Stage 2	Sleep Profile.txt	n/a
+9641.996	0.75	Spindle	Spindle  K.txt	750
+9645.996	1	Spindle	Spindle  K.txt	1000
+9649.996	1	Spindle	Spindle  K.txt	1000
+9653.996	0.5	Spindle	Spindle  K.txt	500
+9664	30	Stage 1	Sleep Profile.txt	n/a
+9692.496	0.5	Spindle	Spindle  K.txt	500
+9694	30	Stage 2	Sleep Profile.txt	n/a
+9699.246	0.5	Spindle	Spindle  K.txt	500
+9704.246	0.5	Spindle	Spindle  K.txt	500
+9719.246	0.5	Spindle	Spindle  K.txt	500
+9721.73	5.051	Arousal EMG	Arousal.txt	5
+9724	30	Stage 1	Sleep Profile.txt	n/a
+9727	4	Arousal EEG	Arousal.txt	4
+9751.746	0.5	Spindle	Spindle  K.txt	500
+9754	30	Stage 2	Sleep Profile.txt	n/a
+9762.246	0.5	Spindle	Spindle  K.txt	500
+9768.246	0.75	Spindle	Spindle  K.txt	750
+9772	3	Arousal EEG	Arousal.txt	3
+9784	30	Stage 2	Sleep Profile.txt	n/a
+9799.996	0.5	Spindle	Spindle  K.txt	500
+9804.246	0.5	Spindle	Spindle  K.txt	500
+9814	30	Stage 2	Sleep Profile.txt	n/a
+9823.996	0.5	Spindle	Spindle  K.txt	500
+9844	30	Stage 1	Sleep Profile.txt	n/a
+9874	30	Stage 1	Sleep Profile.txt	n/a
+9899.746	0.5	Spindle	Spindle  K.txt	500
+9904	30	Stage 2	Sleep Profile.txt	n/a
+9911.185	0.333	K-Complex	Spindle  K.txt	332
+9918.27	4.082	Arousal EMG	Arousal.txt	4
+9922.996	0.5	Spindle	Spindle  K.txt	500
+9934	30	Stage 1	Sleep Profile.txt	n/a
+9939.746	0.5	Spindle	Spindle  K.txt	500
+9952.5	3	Arousal EEG	Arousal.txt	3
+9964	30	Stage 1	Sleep Profile.txt	n/a
+9966.496	2	Spindle	Spindle  K.txt	2000
+9981.797	4.941	Arousal EMG	Arousal.txt	5
+9994	30	Stage 1	Sleep Profile.txt	n/a
+10024	30	Stage 2	Sleep Profile.txt	n/a
+10029.246	0.5	Spindle	Spindle  K.txt	500
+10033.996	0.5	Spindle	Spindle  K.txt	500
+10054	30	Stage 1	Sleep Profile.txt	n/a
+10084	30	Stage 1	Sleep Profile.txt	n/a
+10106.996	0.5	Spindle	Spindle  K.txt	500
+10113.5	3	Arousal EEG	Arousal.txt	3
+10114	30	Stage 2	Sleep Profile.txt	n/a
+10124.746	0.75	Spindle	Spindle  K.txt	750
+10144	30	Stage 2	Sleep Profile.txt	n/a
+10170.746	0.5	Spindle	Spindle  K.txt	500
+10174	30	Stage 2	Sleep Profile.txt	n/a
+10190.246	0.5	Spindle	Spindle  K.txt	500
+10204	30	Stage 1	Sleep Profile.txt	n/a
+10221	3	Arousal EEG	Arousal.txt	3
+10234	30	Stage 1	Sleep Profile.txt	n/a
+10251	3	Arousal EEG	Arousal.txt	3
+10264	30	Rem	Sleep Profile.txt	n/a
+10288	3	REM	REM.txt	69
+10294	30	Rem	Sleep Profile.txt	n/a
+10297.5	3	Arousal EEG	Arousal.txt	3
+10300	3	REM	REM.txt	83
+10324	30	Rem	Sleep Profile.txt	n/a
+10354	30	Rem	Sleep Profile.txt	n/a
+10380.469	4.297	Arousal EMG	Arousal.txt	4
+10384	30	Rem	Sleep Profile.txt	n/a
+10402	3	REM	REM.txt	107
+10414	30	Rem	Sleep Profile.txt	n/a
+10426.996	0.5	Spindle	Spindle  K.txt	500
+10444	30	Rem	Sleep Profile.txt	n/a
+10455.5	3	Arousal EEG	Arousal.txt	3
+10460.091	0.45	K-Complex	Spindle  K.txt	450
+10474	30	Rem	Sleep Profile.txt	n/a
+10489	3	REM	REM.txt	52
+10504	30	Rem	Sleep Profile.txt	n/a
+10534	30	Rem	Sleep Profile.txt	n/a
+10564	30	Rem	Sleep Profile.txt	n/a
+10568	3	Arousal EEG	Arousal.txt	3
+10579	3	REM	REM.txt	68
+10594	30	Rem	Sleep Profile.txt	n/a
+10608.359	3.836	Arousal EMG	Arousal.txt	4
+10624	30	Rem	Sleep Profile.txt	n/a
+10654	30	Rem	Sleep Profile.txt	n/a
+10682.5	3.5	Arousal EEG	Arousal.txt	4
+10684	30	Rem	Sleep Profile.txt	n/a
+10714	30	Rem	Sleep Profile.txt	n/a
+10738	3	REM	REM.txt	68
+10744	30	Rem	Sleep Profile.txt	n/a
+10774	30	Rem	Sleep Profile.txt	n/a
+10804	30	Rem	Sleep Profile.txt	n/a
+10813	3	REM	REM.txt	75
+10819	3	REM	REM.txt	71
+10822	3	REM	REM.txt	61
+10834	30	Rem	Sleep Profile.txt	n/a
+10837	3	REM	REM.txt	69
+10840	3	REM	REM.txt	84
+10855	3	REM	REM.txt	77
+10864	30	Rem	Sleep Profile.txt	n/a
+10890.5	4	Arousal EEG	Arousal.txt	4
+10894	30	Rem	Sleep Profile.txt	n/a
+10921	3	REM	REM.txt	70
+10922.5	3.5	Arousal EEG	Arousal.txt	4
+10922.996	0.5	Spindle	Spindle  K.txt	500
+10924	30	Rem	Sleep Profile.txt	n/a
+10954	30	Rem	Sleep Profile.txt	n/a
+10984	30	Rem	Sleep Profile.txt	n/a
+11010.746	0.5	Spindle	Spindle  K.txt	500
+11014	30	Rem	Sleep Profile.txt	n/a
+11044	30	Rem	Sleep Profile.txt	n/a
+11050	3	REM	REM.txt	63
+11072.5	3	Arousal EEG	Arousal.txt	3
+11074	30	Rem	Sleep Profile.txt	n/a
+11104	30	Rem	Sleep Profile.txt	n/a
+11134	30	Rem	Sleep Profile.txt	n/a
+11158	3	REM	REM.txt	64
+11161	3	REM	REM.txt	55
+11164	30	Rem	Sleep Profile.txt	n/a
+11194	30	Rem	Sleep Profile.txt	n/a
+11211.746	0.75	Spindle	Spindle  K.txt	750
+11218.496	0.5	Spindle	Spindle  K.txt	500
+11224	30	Rem	Sleep Profile.txt	n/a
+11254	3	REM	REM.txt	108
+11254	30	Rem	Sleep Profile.txt	n/a
+11269.746	0.75	Spindle	Spindle  K.txt	750
+11284	30	Rem	Sleep Profile.txt	n/a
+11288.246	0.5	Spindle	Spindle  K.txt	500
+11311	3	REM	REM.txt	75
+11314	3	REM	REM.txt	178
+11314	30	Rem	Sleep Profile.txt	n/a
+11332.746	0.75	Spindle	Spindle  K.txt	750
+11344	30	Rem	Sleep Profile.txt	n/a
+11369	3.5	Arousal EEG	Arousal.txt	4
+11369.496	0.5	Spindle	Spindle  K.txt	500
+11374	30	Rem	Sleep Profile.txt	n/a
+11386	3	REM	REM.txt	87
+11390.5	3	Arousal EEG	Arousal.txt	3
+11404	30	Stage 2	Sleep Profile.txt	n/a
+11434	30	Stage 2	Sleep Profile.txt	n/a
+11441.746	0.5	Spindle	Spindle  K.txt	500
+11448.996	0.5	Spindle	Spindle  K.txt	500
+11464	30	Stage 1	Sleep Profile.txt	n/a
+11494	30	Stage 1	Sleep Profile.txt	n/a
+11499.246	0.5	Spindle	Spindle  K.txt	500
+11524	30	Stage 1	Sleep Profile.txt	n/a
+11531.996	1.5	Spindle	Spindle  K.txt	1500
+11554	30	Stage 1	Sleep Profile.txt	n/a
+11570	3	Arousal EEG	Arousal.txt	3
+11584	30	Stage 1	Sleep Profile.txt	n/a
+11602.996	0.5	Spindle	Spindle  K.txt	500
+11614	30	Stage 1	Sleep Profile.txt	n/a
+11621.496	0.75	Spindle	Spindle  K.txt	750
+11644	30	Stage 2	Sleep Profile.txt	n/a
+11646.246	0.75	Spindle	Spindle  K.txt	750
+11657.996	0.75	Spindle	Spindle  K.txt	750
+11674	30	Stage 2	Sleep Profile.txt	n/a
+11680.996	0.5	Spindle	Spindle  K.txt	500
+11687.496	0.5	Spindle	Spindle  K.txt	500
+11692	3	REM	REM.txt	54
+11692	3.5	Arousal EEG	Arousal.txt	4
+11704	30	Stage 2	Sleep Profile.txt	n/a
+11721.746	0.5	Spindle	Spindle  K.txt	500
+11731.996	0.75	Spindle	Spindle  K.txt	750
+11734	30	Stage 2	Sleep Profile.txt	n/a
+11743.246	0.5	Spindle	Spindle  K.txt	500
+11757.996	0.5	Spindle	Spindle  K.txt	500
+11764	30	Stage 1	Sleep Profile.txt	n/a
+11773.746	0.5	Spindle	Spindle  K.txt	500
+11794	30	Stage 2	Sleep Profile.txt	n/a
+11799.496	0.75	Spindle	Spindle  K.txt	750
+11800.996	0.5	Spindle	Spindle  K.txt	500
+11808.746	0.5	Spindle	Spindle  K.txt	500
+11818.996	1.25	Spindle	Spindle  K.txt	1250
+11821.996	0.5	Spindle	Spindle  K.txt	500
+11824	30	Stage 2	Sleep Profile.txt	n/a
+11825	3	Arousal EEG	Arousal.txt	3
+11829.746	0.5	Spindle	Spindle  K.txt	500
+11833.246	0.75	Spindle	Spindle  K.txt	750
+11838.246	0.75	Spindle	Spindle  K.txt	750
+11849.496	0.75	Spindle	Spindle  K.txt	750
+11853.246	0.75	Spindle	Spindle  K.txt	750
+11854	30	Stage 2	Sleep Profile.txt	n/a
+11880.246	0.5	Spindle	Spindle  K.txt	500
+11884	30	Stage 2	Sleep Profile.txt	n/a
+11885.996	0.75	Spindle	Spindle  K.txt	750
+11914	30	Stage 2	Sleep Profile.txt	n/a
+11921.219	4.676	Arousal EMG	Arousal.txt	5
+11921.246	0.5	Spindle	Spindle  K.txt	500
+11938.496	0.5	Spindle	Spindle  K.txt	500
+11944	30	Stage 2	Sleep Profile.txt	n/a
+11950	3	Arousal EEG	Arousal.txt	3
+11964.5	3	Arousal EEG	Arousal.txt	3
+11974	30	Stage 2	Sleep Profile.txt	n/a
+12001.5	3.5	Arousal EEG	Arousal.txt	4
+12004	30	Stage 2	Sleep Profile.txt	n/a
+12020.5	3	Arousal EEG	Arousal.txt	3
+12034	30	Stage 1	Sleep Profile.txt	n/a
+12039.301	6.609	Arousal EMG	Arousal.txt	7
+12059	3	Arousal EEG	Arousal.txt	3
+12064	30	Stage 2	Sleep Profile.txt	n/a
+12064.746	0.5	Spindle	Spindle  K.txt	500
+12068.746	0.75	Spindle	Spindle  K.txt	750
+12089.496	0.75	Spindle	Spindle  K.txt	750
+12094	30	Stage 2	Sleep Profile.txt	n/a
+12094.181	0.306	K-Complex	Spindle  K.txt	305
+12118.746	0.5	Spindle	Spindle  K.txt	500
+12124	30	Stage 2	Sleep Profile.txt	n/a
+12144.5	3	Arousal EEG	Arousal.txt	3
+12152.496	0.5	Spindle	Spindle  K.txt	500
+12154	30	Stage 2	Sleep Profile.txt	n/a
+12173.246	1	Spindle	Spindle  K.txt	1000
+12184	30	Stage 2	Sleep Profile.txt	n/a
+12214	30	Stage 1	Sleep Profile.txt	n/a
+12236.496	0.75	Spindle	Spindle  K.txt	750
+12244	30	Stage 2	Sleep Profile.txt	n/a
+12244.246	0.75	Spindle	Spindle  K.txt	750
+12274	30	Stage 2	Sleep Profile.txt	n/a
+12274.246	1.25	Spindle	Spindle  K.txt	1250
+12278.496	0.75	Spindle	Spindle  K.txt	750
+12289.996	0.5	Spindle	Spindle  K.txt	500
+12303.996	0.5	Spindle	Spindle  K.txt	500
+12304	30	Stage 2	Sleep Profile.txt	n/a
+12333.246	0.75	Spindle	Spindle  K.txt	750
+12334	30	Stage 2	Sleep Profile.txt	n/a
+12350.559	11.843	Arousal EMG	Arousal.txt	12
+12364	30	Stage 2	Sleep Profile.txt	n/a
+12372.746	0.5	Spindle	Spindle  K.txt	500
+12384.496	0.75	Spindle	Spindle  K.txt	750
+12390.746	0.5	Spindle	Spindle  K.txt	500
+12394	30	Stage 2	Sleep Profile.txt	n/a
+12424	30	Wake	Sleep Profile.txt	n/a
+12424.996	0.5	Spindle	Spindle  K.txt	500
+12430	3	REM	REM.txt	85
+12437.813	3.41	Arousal EMG	Arousal.txt	3
+12454	30	Stage 1	Sleep Profile.txt	n/a
+12474.633	3.492	Arousal EMG	Arousal.txt	3
+12484	30	Stage 1	Sleep Profile.txt	n/a
+12514	30	Stage 1	Sleep Profile.txt	n/a
+12544	30	Stage 1	Sleep Profile.txt	n/a
+12557	3	Arousal EEG	Arousal.txt	3
+12574	30	Stage 2	Sleep Profile.txt	n/a
+12604	30	Stage 2	Sleep Profile.txt	n/a
+12612.5	4	Arousal EEG	Arousal.txt	4
+12617.996	0.5	Spindle	Spindle  K.txt	500
+12634	30	Stage 2	Sleep Profile.txt	n/a
+12641.246	0.5	Spindle	Spindle  K.txt	500
+12643.996	0.5	Spindle	Spindle  K.txt	500
+12645.246	0.5	Spindle	Spindle  K.txt	500
+12646.246	0.5	Spindle	Spindle  K.txt	500
+12664	30	Stage 1	Sleep Profile.txt	n/a
+12674.746	0.5	Spindle	Spindle  K.txt	500
+12694	30	Stage 1	Sleep Profile.txt	n/a
+12719.246	0.75	Spindle	Spindle  K.txt	750
+12724	30	Stage 1	Sleep Profile.txt	n/a
+12754	30	Stage 2	Sleep Profile.txt	n/a
+12774.906	9.18	Arousal EMG	Arousal.txt	9
+12774.996	1.25	Spindle	Spindle  K.txt	1250
+12778.746	0.75	Spindle	Spindle  K.txt	750
+12784	30	Stage 1	Sleep Profile.txt	n/a
+12814	30	Wake	Sleep Profile.txt	n/a
+12844	30	Stage 1	Sleep Profile.txt	n/a
+12874	30	Stage 1	Sleep Profile.txt	n/a
+12904	30	Stage 1	Sleep Profile.txt	n/a
+12934	30	Wake	Sleep Profile.txt	n/a
+12964	30	Stage 2	Sleep Profile.txt	n/a
+12964.496	0.5	Spindle	Spindle  K.txt	500
+12965.746	0.5	Spindle	Spindle  K.txt	500
+12966.746	0.5	Spindle	Spindle  K.txt	500
+12994	30	Stage 1	Sleep Profile.txt	n/a
+13024	30	Stage 1	Sleep Profile.txt	n/a
+13054	30	Stage 1	Sleep Profile.txt	n/a
+13081.832	3.129	Arousal EMG	Arousal.txt	3
+13084	30	Wake	Sleep Profile.txt	n/a
+13102	3	REM	REM.txt	65
+13105	3	REM	REM.txt	60
+13114	30	Wake	Sleep Profile.txt	n/a
+13135	3	REM	REM.txt	110
+13138	3	REM	REM.txt	68
+13141.496	0.5	Spindle	Spindle  K.txt	500
+13142.746	0.5	Spindle	Spindle  K.txt	500
+13144	30	Wake	Sleep Profile.txt	n/a
+13160.848	13.492	Arousal EMG	Arousal.txt	13
+13160.996	0.5	Spindle	Spindle  K.txt	500
+13165.746	0.5	Spindle	Spindle  K.txt	500
+13174	30	Wake	Sleep Profile.txt	n/a
+13204	30	Wake	Sleep Profile.txt	n/a
+13213.883	8.566	Arousal EMG	Arousal.txt	9
+13234	30	Stage 2	Sleep Profile.txt	n/a
+13249	3	REM	REM.txt	53
+13251.496	0.5	Spindle	Spindle  K.txt	500
+13252.496	0.5	Spindle	Spindle  K.txt	500
+13253.496	0.5	Spindle	Spindle  K.txt	500
+13264	30	Stage 1	Sleep Profile.txt	n/a
+13294	30	Stage 1	Sleep Profile.txt	n/a
+13324	30	Stage 1	Sleep Profile.txt	n/a
+13354	30	Stage 1	Sleep Profile.txt	n/a
+13384	30	Stage 1	Sleep Profile.txt	n/a
+13402.66	8.113	Arousal EMG	Arousal.txt	8
+13407.246	0.5	Spindle	Spindle  K.txt	500
+13414	30	Stage 1	Sleep Profile.txt	n/a
+13417	3	Arousal EEG	Arousal.txt	3
+13444	30	Stage 1	Sleep Profile.txt	n/a
+13459.746	0.5	Spindle	Spindle  K.txt	500
+13474	30	Stage 1	Sleep Profile.txt	n/a
+13504	30	Stage 1	Sleep Profile.txt	n/a
+13526.496	0.5	Spindle	Spindle  K.txt	500
+13534	30	Stage 2	Sleep Profile.txt	n/a
+13559.353	0.395	K-Complex	Spindle  K.txt	395
+13564	30	Stage 2	Sleep Profile.txt	n/a
+13588	3	REM	REM.txt	68
+13594	30	Stage 2	Sleep Profile.txt	n/a
+13601.996	0.5	Spindle	Spindle  K.txt	500
+13612.746	0.5	Spindle	Spindle  K.txt	500
+13624	30	Stage 2	Sleep Profile.txt	n/a
+13641.746	0.5	Spindle	Spindle  K.txt	500
+13652.996	0.5	Spindle	Spindle  K.txt	500
+13654	30	Stage 1	Sleep Profile.txt	n/a
+13675.246	0.5	Spindle	Spindle  K.txt	500
+13684	30	Stage 1	Sleep Profile.txt	n/a
+13708.496	0.5	Spindle	Spindle  K.txt	500
+13714	30	Stage 2	Sleep Profile.txt	n/a
+13725.439	0.47	K-Complex	Spindle  K.txt	469
+13726	3	REM	REM.txt	56
+13737.746	0.5	Spindle	Spindle  K.txt	500
+13744	30	Stage 1	Sleep Profile.txt	n/a
+13751.996	1	Spindle	Spindle  K.txt	1000
+13774	30	Stage 2	Sleep Profile.txt	n/a
+13782.496	1	Spindle	Spindle  K.txt	1000
+13792.496	0.5	Spindle	Spindle  K.txt	500
+13804	30	Stage 2	Sleep Profile.txt	n/a
+13804.746	0.5	Spindle	Spindle  K.txt	500
+13806.746	0.75	Spindle	Spindle  K.txt	750
+13811.246	0.5	Spindle	Spindle  K.txt	500
+13815.746	0.5	Spindle	Spindle  K.txt	500
+13834	30	Stage 2	Sleep Profile.txt	n/a
+13838.496	0.5	Spindle	Spindle  K.txt	500
+13843.996	0.5	Spindle	Spindle  K.txt	500
+13864	30	Stage 1	Sleep Profile.txt	n/a
+13894	30	Stage 2	Sleep Profile.txt	n/a
+13905.996	0.5	Spindle	Spindle  K.txt	500
+13924	30	Stage 2	Sleep Profile.txt	n/a
+13926.746	0.5	Spindle	Spindle  K.txt	500
+13939.746	0.5	Spindle	Spindle  K.txt	500
+13954	30	Stage 2	Sleep Profile.txt	n/a
+13984	30	Stage 2	Sleep Profile.txt	n/a
+13988.246	0.5	Spindle	Spindle  K.txt	500
+14014	30	Stage 2	Sleep Profile.txt	n/a
+14023.996	0.75	Spindle	Spindle  K.txt	750
+14044	30	Stage 2	Sleep Profile.txt	n/a
+14050	3	Arousal EEG	Arousal.txt	3
+14074	30	Stage 2	Sleep Profile.txt	n/a
+14084.996	0.5	Spindle	Spindle  K.txt	500
+14089.746	0.5	Spindle	Spindle  K.txt	500
+14104	30	Stage 2	Sleep Profile.txt	n/a
+14116.746	0.5	Spindle	Spindle  K.txt	500
+14127.746	0.75	Spindle	Spindle  K.txt	750
+14134	30	Stage 2	Sleep Profile.txt	n/a
+14137.496	0.5	Spindle	Spindle  K.txt	500
+14164	30	Stage 2	Sleep Profile.txt	n/a
+14165.246	0.5	Spindle	Spindle  K.txt	500
+14194	30	Stage 2	Sleep Profile.txt	n/a
+14206.996	0.75	Spindle	Spindle  K.txt	750
+14211.5	3.5	Arousal EEG	Arousal.txt	4
+14224	30	Stage 2	Sleep Profile.txt	n/a
+14236.496	0.5	Spindle	Spindle  K.txt	500
+14254	30	Stage 2	Sleep Profile.txt	n/a
+14284	30	Stage 3	Sleep Profile.txt	n/a
+14286.5	3	Arousal EEG	Arousal.txt	3
+14314	30	Stage 2	Sleep Profile.txt	n/a
+14334.246	0.5	Spindle	Spindle  K.txt	500
+14344	30	Stage 3	Sleep Profile.txt	n/a
+14374	30	Stage 2	Sleep Profile.txt	n/a
+14404	30	Stage 2	Sleep Profile.txt	n/a
+14434	30	Stage 3	Sleep Profile.txt	n/a
+14437.746	0.5	Spindle	Spindle  K.txt	500
+14464	30	Stage 3	Sleep Profile.txt	n/a
+14477.246	0.5	Spindle	Spindle  K.txt	500
+14492.5	4.5	Arousal EEG	Arousal.txt	5
+14494	30	Stage 3	Sleep Profile.txt	n/a
+14524	30	Stage 3	Sleep Profile.txt	n/a
+14554	30	Stage 3	Sleep Profile.txt	n/a
+14584	30	Stage 3	Sleep Profile.txt	n/a
+14614	30	Stage 2	Sleep Profile.txt	n/a
+14617.5	3	Arousal EEG	Arousal.txt	3
+14631.496	0.75	Spindle	Spindle  K.txt	750
+14644	30	Stage 3	Sleep Profile.txt	n/a
+14668.996	0.5	Spindle	Spindle  K.txt	500
+14674	30	Stage 3	Sleep Profile.txt	n/a
+14704	30	Stage 3	Sleep Profile.txt	n/a
+14734	30	Stage 3	Sleep Profile.txt	n/a
+14764	30	Stage 3	Sleep Profile.txt	n/a
+14790.634	0.505	K-Complex	Spindle  K.txt	504
+14794	30	Stage 3	Sleep Profile.txt	n/a
+14796	3	Arousal EEG	Arousal.txt	3
+14822.746	0.5	Spindle	Spindle  K.txt	500
+14824	30	Stage 3	Sleep Profile.txt	n/a
+14854	30	Stage 3	Sleep Profile.txt	n/a
+14884	30	Stage 3	Sleep Profile.txt	n/a
+14911.996	0.75	Spindle	Spindle  K.txt	750
+14914	30	Stage 3	Sleep Profile.txt	n/a
+14944	30	Stage 3	Sleep Profile.txt	n/a
+14974	30	Stage 3	Sleep Profile.txt	n/a
+15004	30	Stage 3	Sleep Profile.txt	n/a
+15034	30	Stage 3	Sleep Profile.txt	n/a
+15049.496	0.5	Spindle	Spindle  K.txt	500
+15064	30	Stage 3	Sleep Profile.txt	n/a
+15091	3	Arousal EEG	Arousal.txt	3
+15094	30	Stage 3	Sleep Profile.txt	n/a
+15118	3	Arousal EEG	Arousal.txt	3
+15121.246	0.5	Spindle	Spindle  K.txt	500
+15124	30	Stage 3	Sleep Profile.txt	n/a
+15130.496	0.5	Spindle	Spindle  K.txt	500
+15132.746	0.5	Spindle	Spindle  K.txt	500
+15154	30	Stage 3	Sleep Profile.txt	n/a
+15184	30	Stage 3	Sleep Profile.txt	n/a
+15205.715	5.406	Arousal EMG	Arousal.txt	5
+15214	30	Stage 3	Sleep Profile.txt	n/a
+15244	30	Stage 3	Sleep Profile.txt	n/a
+15264.996	0.5	Spindle	Spindle  K.txt	500
+15266.5	3	Arousal EEG	Arousal.txt	3
+15274	30	Stage 3	Sleep Profile.txt	n/a
+15282.746	0.5	Spindle	Spindle  K.txt	500
+15286.746	0.5	Spindle	Spindle  K.txt	500
+15304	30	Stage 3	Sleep Profile.txt	n/a
+15334	30	Stage 3	Sleep Profile.txt	n/a
+15364	30	Stage 3	Sleep Profile.txt	n/a
+15394	30	Stage 3	Sleep Profile.txt	n/a
+15424	30	Stage 3	Sleep Profile.txt	n/a
+15454	30	Stage 3	Sleep Profile.txt	n/a
+15476.5	3	Arousal EEG	Arousal.txt	3
+15484	30	Stage 3	Sleep Profile.txt	n/a
+15514	30	Stage 3	Sleep Profile.txt	n/a
+15523.996	0.5	Spindle	Spindle  K.txt	500
+15544	30	Stage 3	Sleep Profile.txt	n/a
+15574	30	Stage 3	Sleep Profile.txt	n/a
+15604	30	Stage 3	Sleep Profile.txt	n/a
+15631.13	0.325	K-Complex	Spindle  K.txt	325
+15634	30	Stage 3	Sleep Profile.txt	n/a
+15639	3.5	Arousal EEG	Arousal.txt	4
+15662.496	0.5	Spindle	Spindle  K.txt	500
+15664	30	Stage 3	Sleep Profile.txt	n/a
+15694	30	Movement	Sleep Profile.txt	n/a
+15699.246	2.5	Spindle	Spindle  K.txt	2500
+15717.246	0.5	Spindle	Spindle  K.txt	500
+15724	30	Stage 2	Sleep Profile.txt	n/a
+15724.996	0.5	Spindle	Spindle  K.txt	500
+15726.496	0.75	Spindle	Spindle  K.txt	750
+15731.996	0.5	Spindle	Spindle  K.txt	500
+15742.582	11.664	Arousal EMG	Arousal.txt	12
+15754	30	Stage 2	Sleep Profile.txt	n/a
+15754.285	6.559	Arousal EMG	Arousal.txt	7
+15776.996	1	Spindle	Spindle  K.txt	1000
+15778.246	0.5	Spindle	Spindle  K.txt	500
+15781	3	REM	REM.txt	51
+15784	3	REM	REM.txt	74
+15784	30	Stage 1	Sleep Profile.txt	n/a
+15814	30	Stage 3	Sleep Profile.txt	n/a
+15843	3	Arousal EEG	Arousal.txt	3
+15844	30	Stage 3	Sleep Profile.txt	n/a
+15874	30	Stage 3	Sleep Profile.txt	n/a
+15884.5	4	Arousal EEG	Arousal.txt	4
+15904	30	Stage 3	Sleep Profile.txt	n/a
+15927.746	0.75	Spindle	Spindle  K.txt	750
+15933.496	0.5	Spindle	Spindle  K.txt	500
+15934	30	Stage 3	Sleep Profile.txt	n/a
+15935.246	0.5	Spindle	Spindle  K.txt	500
+15937	4	Arousal EEG	Arousal.txt	4
+15944.996	0.75	Spindle	Spindle  K.txt	750
+15946.5	3	Arousal EEG	Arousal.txt	3
+15948.246	0.5	Spindle	Spindle  K.txt	500
+15951.5	3	Arousal EEG	Arousal.txt	3
+15955.746	0.5	Spindle	Spindle  K.txt	500
+15959.996	0.5	Spindle	Spindle  K.txt	500
+15964	30	Stage 1	Sleep Profile.txt	n/a
+15994	30	Stage 2	Sleep Profile.txt	n/a
+16002.746	0.75	Spindle	Spindle  K.txt	750
+16024	30	Stage 3	Sleep Profile.txt	n/a
+16054	30	Stage 3	Sleep Profile.txt	n/a
+16074.496	0.5	Spindle	Spindle  K.txt	500
+16078.996	0.5	Spindle	Spindle  K.txt	500
+16084	30	Stage 3	Sleep Profile.txt	n/a
+16088.996	0.75	Spindle	Spindle  K.txt	750
+16094.746	1	Spindle	Spindle  K.txt	1000
+16113.5	4	Arousal EEG	Arousal.txt	4
+16114	30	Stage 3	Sleep Profile.txt	n/a
+16121.496	0.5	Spindle	Spindle  K.txt	500
+16131.5	4	Arousal EEG	Arousal.txt	4
+16140	4	Arousal EEG	Arousal.txt	4
+16143.996	0.75	Spindle	Spindle  K.txt	750
+16144	30	Movement	Sleep Profile.txt	n/a
+16144.996	1.5	Spindle	Spindle  K.txt	1500
+16146.746	0.75	Spindle	Spindle  K.txt	750
+16148.996	0.5	Spindle	Spindle  K.txt	500
+16149.996	0.75	Spindle	Spindle  K.txt	750
+16172	4	Arousal EEG	Arousal.txt	4
+16174	30	Stage 2	Sleep Profile.txt	n/a
+16201.996	0.5	Spindle	Spindle  K.txt	500
+16204	30	Stage 2	Sleep Profile.txt	n/a
+16206.496	0.75	Spindle	Spindle  K.txt	750
+16228	3.5	Arousal EEG	Arousal.txt	4
+16232.246	0.5	Spindle	Spindle  K.txt	500
+16234	3	REM	REM.txt	53
+16234	30	Stage 2	Sleep Profile.txt	n/a
+16234.496	0.5	Spindle	Spindle  K.txt	500
+16235.246	0.5	Spindle	Spindle  K.txt	500
+16264	30	Stage 2	Sleep Profile.txt	n/a
+16280.246	0.5	Spindle	Spindle  K.txt	500
+16291.5	3	Arousal EEG	Arousal.txt	3
+16294	30	Stage 2	Sleep Profile.txt	n/a
+16299.746	0.5	Spindle	Spindle  K.txt	500
+16310.246	0.5	Spindle	Spindle  K.txt	500
+16324	30	Stage 2	Sleep Profile.txt	n/a
+16328.496	0.5	Spindle	Spindle  K.txt	500
+16349.746	0.5	Spindle	Spindle  K.txt	500
+16354	30	Stage 1	Sleep Profile.txt	n/a
+16384	30	Stage 3	Sleep Profile.txt	n/a
+16397.246	0.75	Spindle	Spindle  K.txt	750
+16414	30	Stage 1	Sleep Profile.txt	n/a
+16428.246	1	Spindle	Spindle  K.txt	1000
+16444	30	Stage 3	Sleep Profile.txt	n/a
+16448.246	0.5	Spindle	Spindle  K.txt	500
+16459.996	0.5	Spindle	Spindle  K.txt	500
+16474	30	Stage 2	Sleep Profile.txt	n/a
+16475.746	0.5	Spindle	Spindle  K.txt	500
+16479.746	0.75	Spindle	Spindle  K.txt	750
+16492.996	0.5	Spindle	Spindle  K.txt	500
+16500.746	0.75	Spindle	Spindle  K.txt	750
+16504	30	Stage 2	Sleep Profile.txt	n/a
+16512.746	0.5	Spindle	Spindle  K.txt	500
+16520.996	0.5	Spindle	Spindle  K.txt	500
+16527.746	0.5	Spindle	Spindle  K.txt	500
+16533.496	0.5	Spindle	Spindle  K.txt	500
+16534	30	Stage 2	Sleep Profile.txt	n/a
+16541.996	0.5	Spindle	Spindle  K.txt	500
+16549.996	0.5	Spindle	Spindle  K.txt	500
+16553.746	0.5	Spindle	Spindle  K.txt	500
+16556.996	0.75	Spindle	Spindle  K.txt	750
+16562.5	3	Arousal EEG	Arousal.txt	3
+16564	30	Stage 2	Sleep Profile.txt	n/a
+16594	30	Stage 2	Sleep Profile.txt	n/a
+16604	3	Arousal EEG	Arousal.txt	3
+16616.496	0.5	Spindle	Spindle  K.txt	500
+16621.666	0.325	K-Complex	Spindle  K.txt	325
+16624	30	Stage 2	Sleep Profile.txt	n/a
+16635.996	0.75	Spindle	Spindle  K.txt	750
+16639.652	3.899	Arousal EMG	Arousal.txt	4
+16654	30	Stage 3	Sleep Profile.txt	n/a
+16658.246	0.5	Spindle	Spindle  K.txt	500
+16684	30	Stage 2	Sleep Profile.txt	n/a
+16689.996	0.5	Spindle	Spindle  K.txt	500
+16704.246	0.5	Spindle	Spindle  K.txt	500
+16714	30	Stage 2	Sleep Profile.txt	n/a
+16734.246	0.5	Spindle	Spindle  K.txt	500
+16739	3	Arousal EEG	Arousal.txt	3
+16743.746	0.5	Spindle	Spindle  K.txt	500
+16744	30	Stage 2	Sleep Profile.txt	n/a
+16761.746	1	Spindle	Spindle  K.txt	1000
+16765.746	0.5	Spindle	Spindle  K.txt	500
+16766.746	0.75	Spindle	Spindle  K.txt	750
+16774	30	Movement	Sleep Profile.txt	n/a
+16798.246	0.5	Spindle	Spindle  K.txt	500
+16804	30	Movement	Sleep Profile.txt	n/a
+16805.746	0.5	Spindle	Spindle  K.txt	500
+16817.965	6.265	Arousal EMG	Arousal.txt	6
+16819	3	REM	REM.txt	94
+16822	3	REM	REM.txt	88
+16829.246	0.5	Spindle	Spindle  K.txt	500
+16829.996	0.5	Spindle	Spindle  K.txt	500
+16834	30	Stage 1	Sleep Profile.txt	n/a
+16864	30	Stage 1	Sleep Profile.txt	n/a
+16867.5	3.5	Arousal EEG	Arousal.txt	4
+16892	3	Arousal EEG	Arousal.txt	3
+16894	30	Stage 1	Sleep Profile.txt	n/a
+16924	30	Stage 1	Sleep Profile.txt	n/a
+16927.746	0.5	Spindle	Spindle  K.txt	500
+16954	30	Stage 2	Sleep Profile.txt	n/a
+16982.246	0.5	Spindle	Spindle  K.txt	500
+16984	30	Stage 1	Sleep Profile.txt	n/a
+17005.996	0.5	Spindle	Spindle  K.txt	500
+17014	30	Stage 1	Sleep Profile.txt	n/a
+17044	30	Stage 1	Sleep Profile.txt	n/a
+17074	30	Stage 1	Sleep Profile.txt	n/a
+17104	30	Stage 2	Sleep Profile.txt	n/a
+17113.5	4	Arousal EEG	Arousal.txt	4
+17134	30	Stage 2	Sleep Profile.txt	n/a
+17135.746	1.25	Spindle	Spindle  K.txt	1250
+17145.496	0.5	Spindle	Spindle  K.txt	500
+17155.996	0.5	Spindle	Spindle  K.txt	500
+17164	30	Stage 1	Sleep Profile.txt	n/a
+17194	30	Stage 2	Sleep Profile.txt	n/a
+17210.5	3.5	Arousal EEG	Arousal.txt	4
+17218.246	0.5	Spindle	Spindle  K.txt	500
+17224	30	Stage 1	Sleep Profile.txt	n/a
+17254	30	Stage 2	Sleep Profile.txt	n/a
+17272	4	Arousal EEG	Arousal.txt	4
+17284	30	Stage 2	Sleep Profile.txt	n/a
+17290.746	0.5	Spindle	Spindle  K.txt	500
+17295.996	0.5	Spindle	Spindle  K.txt	500
+17299.746	0.75	Spindle	Spindle  K.txt	750
+17303.746	0.5	Spindle	Spindle  K.txt	500
+17314	30	Stage 1	Sleep Profile.txt	n/a
+17344	30	Stage 1	Sleep Profile.txt	n/a
+17349.5	3.5	Arousal EEG	Arousal.txt	4
+17361.5	5	Arousal EEG	Arousal.txt	5
+17374	30	Stage 2	Sleep Profile.txt	n/a
+17383.496	0.5	Spindle	Spindle  K.txt	500
+17387.246	0.5	Spindle	Spindle  K.txt	500
+17403.246	0.5	Spindle	Spindle  K.txt	500
+17404	30	Stage 2	Sleep Profile.txt	n/a
+17408	3.5	Arousal EEG	Arousal.txt	4
+17414.746	0.5	Spindle	Spindle  K.txt	500
+17431.246	0.5	Spindle	Spindle  K.txt	500
+17434	30	Stage 2	Sleep Profile.txt	n/a
+17451.496	0.5	Spindle	Spindle  K.txt	500
+17452.5	3	Arousal EEG	Arousal.txt	3
+17461.746	0.5	Spindle	Spindle  K.txt	500
+17464	30	Stage 2	Sleep Profile.txt	n/a
+17494	30	Stage 2	Sleep Profile.txt	n/a
+17504.496	0.75	Spindle	Spindle  K.txt	750
+17516.996	0.75	Spindle	Spindle  K.txt	750
+17521.246	0.75	Spindle	Spindle  K.txt	750
+17524	30	Stage 2	Sleep Profile.txt	n/a
+17542.996	1	Spindle	Spindle  K.txt	1000
+17554	30	Stage 2	Sleep Profile.txt	n/a
+17557.246	0.5	Spindle	Spindle  K.txt	500
+17560.5	3.5	Arousal EEG	Arousal.txt	4
+17561.746	0.5	Spindle	Spindle  K.txt	500
+17573.246	0.75	Spindle	Spindle  K.txt	750
+17584	30	Stage 1	Sleep Profile.txt	n/a
+17614	30	Stage 1	Sleep Profile.txt	n/a
+17639.496	0.5	Spindle	Spindle  K.txt	500
+17644	30	Stage 1	Sleep Profile.txt	n/a
+17651.908	0.391	K-Complex	Spindle  K.txt	391
+17653	3.5	Arousal EEG	Arousal.txt	4
+17674	30	Stage 2	Sleep Profile.txt	n/a
+17674.746	0.5	Spindle	Spindle  K.txt	500
+17682.246	0.5	Spindle	Spindle  K.txt	500
+17689.996	0.75	Spindle	Spindle  K.txt	750
+17704	30	Stage 2	Sleep Profile.txt	n/a
+17704.496	0.5	Spindle	Spindle  K.txt	500
+17713.746	0.5	Spindle	Spindle  K.txt	500
+17719.779	0.321	K-Complex	Spindle  K.txt	321
+17734	30	Stage 2	Sleep Profile.txt	n/a
+17745.746	0.5	Spindle	Spindle  K.txt	500
+17756.996	0.5	Spindle	Spindle  K.txt	500
+17757	3.5	Arousal EEG	Arousal.txt	4
+17764	30	Stage 2	Sleep Profile.txt	n/a
+17774.746	0.5	Spindle	Spindle  K.txt	500
+17779.996	0.75	Spindle	Spindle  K.txt	750
+17789.496	0.5	Spindle	Spindle  K.txt	500
+17793.996	0.5	Spindle	Spindle  K.txt	500
+17794	30	Stage 3	Sleep Profile.txt	n/a
+17807.996	1	Spindle	Spindle  K.txt	1000
+17824	30	Stage 3	Sleep Profile.txt	n/a
+17838.727	4.015	Arousal EMG	Arousal.txt	4
+17840.996	0.5	Spindle	Spindle  K.txt	500
+17853.5	3	Arousal EEG	Arousal.txt	3
+17854	30	Stage 2	Sleep Profile.txt	n/a
+17865.996	0.5	Spindle	Spindle  K.txt	500
+17873.246	0.75	Spindle	Spindle  K.txt	750
+17884	30	Stage 2	Sleep Profile.txt	n/a
+17892.496	0.5	Spindle	Spindle  K.txt	500
+17897.496	0.75	Spindle	Spindle  K.txt	750
+17914	30	Stage 2	Sleep Profile.txt	n/a
+17917.496	0.5	Spindle	Spindle  K.txt	500
+17930.246	1	Spindle	Spindle  K.txt	1000
+17944	30	Stage 1	Sleep Profile.txt	n/a
+17974	30	Stage 2	Sleep Profile.txt	n/a
+17975.996	0.5	Spindle	Spindle  K.txt	500
+17984.996	1.25	Spindle	Spindle  K.txt	1250
+18004	30	Stage 2	Sleep Profile.txt	n/a
+18034	30	Stage 2	Sleep Profile.txt	n/a
+18036.746	0.5	Spindle	Spindle  K.txt	500
+18040.996	0.75	Spindle	Spindle  K.txt	750
+18044.814	0.575	K-Complex	Spindle  K.txt	575
+18062.496	0.5	Spindle	Spindle  K.txt	500
+18064	30	Stage 2	Sleep Profile.txt	n/a
+18091.746	0.75	Spindle	Spindle  K.txt	750
+18094	30	Stage 2	Sleep Profile.txt	n/a
+18101.746	0.75	Spindle	Spindle  K.txt	750
+18107.746	0.5	Spindle	Spindle  K.txt	500
+18121.496	0.75	Spindle	Spindle  K.txt	750
+18124	30	Stage 2	Sleep Profile.txt	n/a
+18141.496	0.5	Spindle	Spindle  K.txt	500
+18154	30	Stage 2	Sleep Profile.txt	n/a
+18184	30	Stage 2	Sleep Profile.txt	n/a
+18185.5	3.5	Arousal EEG	Arousal.txt	4
+18186.246	0.75	Spindle	Spindle  K.txt	750
+18190.246	0.5	Spindle	Spindle  K.txt	500
+18214	30	Stage 2	Sleep Profile.txt	n/a
+18217.746	0.5	Spindle	Spindle  K.txt	500
+18229.496	0.5	Spindle	Spindle  K.txt	500
+18236.246	0.75	Spindle	Spindle  K.txt	750
+18244	30	Stage 2	Sleep Profile.txt	n/a
+18254.246	0.5	Spindle	Spindle  K.txt	500
+18262.746	0.5	Spindle	Spindle  K.txt	500
+18270.246	0.5	Spindle	Spindle  K.txt	500
+18274	30	Stage 2	Sleep Profile.txt	n/a
+18280.496	0.5	Spindle	Spindle  K.txt	500
+18285.496	0.5	Spindle	Spindle  K.txt	500
+18304	30	Stage 3	Sleep Profile.txt	n/a
+18329.223	3.894	Arousal EMG	Arousal.txt	4
+18334	30	Stage 3	Sleep Profile.txt	n/a
+18348.996	0.75	Spindle	Spindle  K.txt	750
+18364	30	Stage 3	Sleep Profile.txt	n/a
+18394	30	Stage 2	Sleep Profile.txt	n/a
+18406.246	0.5	Spindle	Spindle  K.txt	500
+18415.496	0.75	Spindle	Spindle  K.txt	750
+18424	30	Stage 2	Sleep Profile.txt	n/a
+18428.246	1.5	Spindle	Spindle  K.txt	1500
+18454	30	Stage 2	Sleep Profile.txt	n/a
+18466.996	1	Spindle	Spindle  K.txt	1000
+18470.746	0.5	Spindle	Spindle  K.txt	500
+18476.246	1	Spindle	Spindle  K.txt	1000
+18482.996	0.5	Spindle	Spindle  K.txt	500
+18484	30	Stage 2	Sleep Profile.txt	n/a
+18499.496	0.5	Spindle	Spindle  K.txt	500
+18504.496	0.75	Spindle	Spindle  K.txt	750
+18514	30	Stage 2	Sleep Profile.txt	n/a
+18518.246	0.5	Spindle	Spindle  K.txt	500
+18544	30	Stage 1	Sleep Profile.txt	n/a
+18567.228	0.337	K-Complex	Spindle  K.txt	336
+18574	30	Stage 2	Sleep Profile.txt	n/a
+18580.996	0.5	Spindle	Spindle  K.txt	500
+18581.996	0.5	Spindle	Spindle  K.txt	500
+18584.746	0.5	Spindle	Spindle  K.txt	500
+18601.996	0.75	Spindle	Spindle  K.txt	750
+18604	30	Stage 2	Sleep Profile.txt	n/a
+18632.246	0.5	Spindle	Spindle  K.txt	500
+18634	30	Stage 2	Sleep Profile.txt	n/a
+18638.746	0.75	Spindle	Spindle  K.txt	750
+18640.746	1	Spindle	Spindle  K.txt	1000
+18644.246	1	Spindle	Spindle  K.txt	1000
+18664	30	Stage 3	Sleep Profile.txt	n/a
+18668.246	0.75	Spindle	Spindle  K.txt	750
+18685.496	0.5	Spindle	Spindle  K.txt	500
+18694	30	Stage 2	Sleep Profile.txt	n/a
+18702.496	1	Spindle	Spindle  K.txt	1000
+18706.496	0.75	Spindle	Spindle  K.txt	750
+18709.795	0.305	K-Complex	Spindle  K.txt	305
+18724	30	Stage 1	Sleep Profile.txt	n/a
+18754	30	Stage 2	Sleep Profile.txt	n/a
+18770.746	0.75	Spindle	Spindle  K.txt	750
+18779.746	0.5	Spindle	Spindle  K.txt	500
+18784	30	Stage 2	Sleep Profile.txt	n/a
+18798.746	0.75	Spindle	Spindle  K.txt	750
+18801.966	0.337	K-Complex	Spindle  K.txt	336
+18814	30	Stage 2	Sleep Profile.txt	n/a
+18824.996	1	Spindle	Spindle  K.txt	1000
+18844	30	Stage 2	Sleep Profile.txt	n/a
+18874	30	Stage 2	Sleep Profile.txt	n/a
+18880.496	0.5	Spindle	Spindle  K.txt	500
+18885.496	0.5	Spindle	Spindle  K.txt	500
+18904	30	Stage 2	Sleep Profile.txt	n/a
+18907.246	0.5	Spindle	Spindle  K.txt	500
+18923.5	3	Arousal EEG	Arousal.txt	3
+18926.496	0.5	Spindle	Spindle  K.txt	500
+18934	30	Stage 2	Sleep Profile.txt	n/a
+18955.496	0.5	Spindle	Spindle  K.txt	500
+18963	4	Arousal EEG	Arousal.txt	4
+18964	30	Stage 2	Sleep Profile.txt	n/a
+18966.246	1.25	Spindle	Spindle  K.txt	1250
+18971.496	0.5	Spindle	Spindle  K.txt	500
+18972.246	0.75	Spindle	Spindle  K.txt	750
+18988.496	0.75	Spindle	Spindle  K.txt	750
+18994	30	Stage 2	Sleep Profile.txt	n/a
+18994.996	0.5	Spindle	Spindle  K.txt	500
+18996.746	0.5	Spindle	Spindle  K.txt	500
+18997.996	0.5	Spindle	Spindle  K.txt	500
+18998.996	0.5	Spindle	Spindle  K.txt	500
+19011.996	0.5	Spindle	Spindle  K.txt	500
+19015.996	0.5	Spindle	Spindle  K.txt	500
+19024	30	Stage 1	Sleep Profile.txt	n/a
+19036.246	0.75	Spindle	Spindle  K.txt	750
+19037	3	Arousal EEG	Arousal.txt	3
+19054	30	Stage 1	Sleep Profile.txt	n/a
+19084	30	Stage 2	Sleep Profile.txt	n/a
+19087.246	0.5	Spindle	Spindle  K.txt	500
+19105.996	0.75	Spindle	Spindle  K.txt	750
+19114	30	Stage 2	Sleep Profile.txt	n/a
+19115.246	0.5	Spindle	Spindle  K.txt	500
+19134.996	0.75	Spindle	Spindle  K.txt	750
+19144	30	Stage 3	Sleep Profile.txt	n/a
+19150.996	0.5	Spindle	Spindle  K.txt	500
+19155.746	0.5	Spindle	Spindle  K.txt	500
+19158.246	0.5	Spindle	Spindle  K.txt	500
+19174	30	Stage 2	Sleep Profile.txt	n/a
+19180.996	0.5	Spindle	Spindle  K.txt	500
+19204	30	Stage 3	Sleep Profile.txt	n/a
+19208.996	0.75	Spindle	Spindle  K.txt	750
+19214.746	0.5	Spindle	Spindle  K.txt	500
+19218.5	3.5	Arousal EEG	Arousal.txt	4
+19234	30	Stage 1	Sleep Profile.txt	n/a
+19248.115	0.422	K-Complex	Spindle  K.txt	422
+19264	30	Stage 2	Sleep Profile.txt	n/a
+19271	3	Arousal EEG	Arousal.txt	3
+19273.746	0.5	Spindle	Spindle  K.txt	500
+19289.996	0.5	Spindle	Spindle  K.txt	500
+19292.996	0.5	Spindle	Spindle  K.txt	500
+19294	30	Stage 2	Sleep Profile.txt	n/a
+19307.496	0.5	Spindle	Spindle  K.txt	500
+19308.246	0.75	Spindle	Spindle  K.txt	750
+19324	30	Stage 3	Sleep Profile.txt	n/a
+19327.746	0.5	Spindle	Spindle  K.txt	500
+19354	30	Stage 2	Sleep Profile.txt	n/a
+19359.746	0.5	Spindle	Spindle  K.txt	500
+19362.996	1	Spindle	Spindle  K.txt	1000
+19372.246	0.5	Spindle	Spindle  K.txt	500
+19375.746	0.5	Spindle	Spindle  K.txt	500
+19384	30	Stage 2	Sleep Profile.txt	n/a
+19388.496	1	Spindle	Spindle  K.txt	1000
+19395.496	0.5	Spindle	Spindle  K.txt	500
+19414	30	Stage 2	Sleep Profile.txt	n/a
+19415.496	0.5	Spindle	Spindle  K.txt	500
+19441.746	0.5	Spindle	Spindle  K.txt	500
+19444	30	Stage 2	Sleep Profile.txt	n/a
+19452.496	0.5	Spindle	Spindle  K.txt	500
+19453	3	Arousal EEG	Arousal.txt	3
+19473	4	Arousal EEG	Arousal.txt	4
+19473.996	0.5	Spindle	Spindle  K.txt	500
+19474	30	Stage 2	Sleep Profile.txt	n/a
+19481.996	0.5	Spindle	Spindle  K.txt	500
+19488.996	0.75	Spindle	Spindle  K.txt	750
+19504	30	Stage 2	Sleep Profile.txt	n/a
+19522.246	0.5	Spindle	Spindle  K.txt	500
+19527.996	0.5	Spindle	Spindle  K.txt	500
+19534	30	Stage 2	Sleep Profile.txt	n/a
+19536.246	0.5	Spindle	Spindle  K.txt	500
+19551.746	1.25	Spindle	Spindle  K.txt	1250
+19552.5	3	Arousal EEG	Arousal.txt	3
+19555.246	1.25	Spindle	Spindle  K.txt	1250
+19564	30	Stage 2	Sleep Profile.txt	n/a
+19567.996	0.5	Spindle	Spindle  K.txt	500
+19571.246	0.75	Spindle	Spindle  K.txt	750
+19579.746	0.5	Spindle	Spindle  K.txt	500
+19592.246	0.5	Spindle	Spindle  K.txt	500
+19594	30	Stage 2	Sleep Profile.txt	n/a
+19596.496	1	Spindle	Spindle  K.txt	1000
+19624	30	Stage 2	Sleep Profile.txt	n/a
+19626.246	0.5	Spindle	Spindle  K.txt	500
+19639.746	0.75	Spindle	Spindle  K.txt	750
+19651.246	0.5	Spindle	Spindle  K.txt	500
+19654	30	Stage 3	Sleep Profile.txt	n/a
+19654.746	0.5	Spindle	Spindle  K.txt	500
+19684	30	Stage 1	Sleep Profile.txt	n/a
+19714	30	Stage 1	Sleep Profile.txt	n/a
+19740.496	0.5	Spindle	Spindle  K.txt	500
+19744	30	Stage 2	Sleep Profile.txt	n/a
+19746.746	0.5	Spindle	Spindle  K.txt	500
+19751	3	Arousal EEG	Arousal.txt	3
+19768	3	REM	REM.txt	67
+19768.496	0.75	Spindle	Spindle  K.txt	750
+19774	30	Stage 3	Sleep Profile.txt	n/a
+19776.5	3.5	Arousal EEG	Arousal.txt	4
+19796.246	0.75	Spindle	Spindle  K.txt	750
+19804	30	Stage 2	Sleep Profile.txt	n/a
+19809.996	0.5	Spindle	Spindle  K.txt	500
+19813.746	0.5	Spindle	Spindle  K.txt	500
+19834	30	Stage 3	Sleep Profile.txt	n/a
+19842.746	1.25	Spindle	Spindle  K.txt	1250
+19856.781	6.227	Arousal EMG	Arousal.txt	6
+19864	30	Stage 1	Sleep Profile.txt	n/a
+19872.02	3.148	Arousal EMG	Arousal.txt	3
+19884.246	0.5	Spindle	Spindle  K.txt	500
+19894	30	Stage 3	Sleep Profile.txt	n/a
+19907	3	Arousal EEG	Arousal.txt	3
+19920.5	3	Arousal EEG	Arousal.txt	3
+19924	30	Stage 2	Sleep Profile.txt	n/a
+19933.5	3	Arousal EEG	Arousal.txt	3
+19950.996	0.75	Spindle	Spindle  K.txt	750
+19953.246	0.5	Spindle	Spindle  K.txt	500
+19954	30	Stage 2	Sleep Profile.txt	n/a
+19963.746	0.5	Spindle	Spindle  K.txt	500
+19966	3	Arousal EEG	Arousal.txt	3
+19976.246	0.5	Spindle	Spindle  K.txt	500
+19984	30	Movement	Sleep Profile.txt	n/a
+19993.996	0.5	Spindle	Spindle  K.txt	500
+19995.5	3	Arousal EEG	Arousal.txt	3
+20003.746	0.5	Spindle	Spindle  K.txt	500
+20008.996	0.5	Spindle	Spindle  K.txt	500
+20009.996	0.5	Spindle	Spindle  K.txt	500
+20014	30	Stage 2	Sleep Profile.txt	n/a
+20025.496	0.5	Spindle	Spindle  K.txt	500
+20034.496	0.5	Spindle	Spindle  K.txt	500
+20044	30	Stage 2	Sleep Profile.txt	n/a
+20052.496	0.5	Spindle	Spindle  K.txt	500
+20055	3.5	Arousal EEG	Arousal.txt	4
+20064.5	3	Arousal EEG	Arousal.txt	3
+20074	30	Stage 2	Sleep Profile.txt	n/a
+20092	3	Arousal EEG	Arousal.txt	3
+20104	30	Stage 2	Sleep Profile.txt	n/a
+20104.496	1.25	Spindle	Spindle  K.txt	1250
+20109.996	0.75	Spindle	Spindle  K.txt	750
+20115.246	0.5	Spindle	Spindle  K.txt	500
+20116.779	0.423	K-Complex	Spindle  K.txt	422
+20125.746	0.75	Spindle	Spindle  K.txt	750
+20129.996	0.75	Spindle	Spindle  K.txt	750
+20134	30	Stage 2	Sleep Profile.txt	n/a
+20134.746	0.75	Spindle	Spindle  K.txt	750
+20137.996	0.5	Spindle	Spindle  K.txt	500
+20139.496	1	Spindle	Spindle  K.txt	1000
+20142.996	0.5	Spindle	Spindle  K.txt	500
+20151.496	0.75	Spindle	Spindle  K.txt	750
+20164	30	Stage 2	Sleep Profile.txt	n/a
+20194	30	Stage 2	Sleep Profile.txt	n/a
+20209.246	0.5	Spindle	Spindle  K.txt	500
+20220	3	Arousal EEG	Arousal.txt	3
+20224	30	Stage 2	Sleep Profile.txt	n/a
+20237.267	0.458	K-Complex	Spindle  K.txt	457
+20241.246	0.5	Spindle	Spindle  K.txt	500
+20242	3	REM	REM.txt	79
+20254	30	Stage 1	Sleep Profile.txt	n/a
+20261	3.5	Arousal EEG	Arousal.txt	4
+20284	30	Stage 1	Sleep Profile.txt	n/a
+20284.496	0.75	Spindle	Spindle  K.txt	750
+20314	30	Stage 1	Sleep Profile.txt	n/a
+20344	30	Stage 1	Sleep Profile.txt	n/a
+20374	30	Stage 1	Sleep Profile.txt	n/a
+20404	30	Stage 1	Sleep Profile.txt	n/a
+20434	30	Rem	Sleep Profile.txt	n/a
+20461	3	REM	REM.txt	53
+20464	30	Rem	Sleep Profile.txt	n/a
+20467.5	3	Arousal EEG	Arousal.txt	3
+20494	30	Rem	Sleep Profile.txt	n/a
+20524	30	Rem	Sleep Profile.txt	n/a
+20554	30	Rem	Sleep Profile.txt	n/a
+20584	30	Rem	Sleep Profile.txt	n/a
+20614	30	Rem	Sleep Profile.txt	n/a
+20626	3	REM	REM.txt	100
+20644	30	Rem	Sleep Profile.txt	n/a
+20674	30	Rem	Sleep Profile.txt	n/a
+20686.246	0.5	Spindle	Spindle  K.txt	500
+20704	30	Rem	Sleep Profile.txt	n/a
+20719	3	REM	REM.txt	96
+20734	30	Rem	Sleep Profile.txt	n/a
+20737	3	REM	REM.txt	77
+20764	30	Rem	Sleep Profile.txt	n/a
+20794	30	Rem	Sleep Profile.txt	n/a
+20824	30	Rem	Sleep Profile.txt	n/a
+20836	3	REM	REM.txt	65
+20851.746	0.75	Spindle	Spindle  K.txt	750
+20854	30	Movement	Sleep Profile.txt	n/a
+20874.945	3.133	Arousal EMG	Arousal.txt	3
+20884	30	Stage 1	Sleep Profile.txt	n/a
+20908	3	REM	REM.txt	53
+20914	30	Rem	Sleep Profile.txt	n/a
+20917	3	REM	REM.txt	102
+20920	3	REM	REM.txt	100
+20944	30	Rem	Sleep Profile.txt	n/a
+20974	30	Rem	Sleep Profile.txt	n/a
+21004	30	Rem	Sleep Profile.txt	n/a
+21022	3	REM	REM.txt	71
+21034	30	Rem	Sleep Profile.txt	n/a
+21037	3	REM	REM.txt	91
+21058	3	REM	REM.txt	53
+21064	30	Rem	Sleep Profile.txt	n/a
+21094	30	Rem	Sleep Profile.txt	n/a
+21101	3	Arousal EEG	Arousal.txt	3
+21124	30	Rem	Sleep Profile.txt	n/a
+21154	30	Rem	Sleep Profile.txt	n/a
+21167.887	9.578	Arousal EMG	Arousal.txt	10
+21171.246	0.75	Spindle	Spindle  K.txt	750
+21173.996	1	Spindle	Spindle  K.txt	1000
+21178	3	REM	REM.txt	110
+21184	30	Stage 1	Sleep Profile.txt	n/a
+21189.246	0.5	Spindle	Spindle  K.txt	500
+21214	30	Stage 1	Sleep Profile.txt	n/a
+21244	30	Stage 1	Sleep Profile.txt	n/a
+21274	30	Stage 1	Sleep Profile.txt	n/a
+21304	30	Stage 1	Sleep Profile.txt	n/a
+21334	30	Stage 1	Sleep Profile.txt	n/a
+21364	30	Stage 1	Sleep Profile.txt	n/a
+21394	3	Arousal EEG	Arousal.txt	3
+21394	30	Stage 1	Sleep Profile.txt	n/a
+21424	30	Stage 1	Sleep Profile.txt	n/a
+21432.133	5.297	Arousal EMG	Arousal.txt	5
+21443	5	Arousal EEG	Arousal.txt	5
+21453	3	Arousal EEG	Arousal.txt	3
+21454	30	Stage 1	Sleep Profile.txt	n/a
+21484	30	Stage 1	Sleep Profile.txt	n/a
+21514	30	Stage 1	Sleep Profile.txt	n/a
+21544	30	Stage 1	Sleep Profile.txt	n/a
+21574	30	Stage 1	Sleep Profile.txt	n/a
+21604	30	Stage 1	Sleep Profile.txt	n/a
+21618.598	5.332	Arousal EMG	Arousal.txt	5
+21634	30	Stage 1	Sleep Profile.txt	n/a
+21664	30	Rem	Sleep Profile.txt	n/a
+21676	3	REM	REM.txt	79
+21694	30	Rem	Sleep Profile.txt	n/a
+21724	30	Rem	Sleep Profile.txt	n/a
+21754	30	Rem	Sleep Profile.txt	n/a
+21760	3	REM	REM.txt	101
+21762.5	4	Arousal EEG	Arousal.txt	4
+21784	30	Rem	Sleep Profile.txt	n/a
+21814	30	Rem	Sleep Profile.txt	n/a
+21835	3	REM	REM.txt	62
+21844	30	Rem	Sleep Profile.txt	n/a
+21874	30	Rem	Sleep Profile.txt	n/a
+21904	30	Rem	Sleep Profile.txt	n/a
+21906.746	0.5	Spindle	Spindle  K.txt	500
+21934	30	Rem	Sleep Profile.txt	n/a
+21946	3	REM	REM.txt	46
+21964	30	Rem	Sleep Profile.txt	n/a
+21978.996	1.75	Spindle	Spindle  K.txt	1750
+21979	3	REM	REM.txt	69
+21994	30	Stage 1	Sleep Profile.txt	n/a
+22007	3	Arousal EEG	Arousal.txt	3
+22024	30	Stage 1	Sleep Profile.txt	n/a
+22054	30	Stage 1	Sleep Profile.txt	n/a
+22084	30	Stage 1	Sleep Profile.txt	n/a
+22099.996	0.75	Spindle	Spindle  K.txt	750
+22114	30	Stage 1	Sleep Profile.txt	n/a
+22138.996	0.5	Spindle	Spindle  K.txt	500
+22144	30	Stage 1	Sleep Profile.txt	n/a
+22168.242	4.391	Arousal EMG	Arousal.txt	4
+22174	30	Stage 1	Sleep Profile.txt	n/a
+22174.695	4.207	Arousal EMG	Arousal.txt	4
+22189.5	3	Arousal EEG	Arousal.txt	3
+22194.793	3.328	Arousal EMG	Arousal.txt	3
+22200.277	9.629	Arousal EMG	Arousal.txt	10
+22204	30	Stage 2	Sleep Profile.txt	n/a
+22212.73	4.665	Arousal EMG	Arousal.txt	5
+22219.746	0.5	Spindle	Spindle  K.txt	500
+22230.996	0.5	Spindle	Spindle  K.txt	500
+22232.746	0.5	Spindle	Spindle  K.txt	500
+22234	30	Stage 1	Sleep Profile.txt	n/a
+22258.5	3	Arousal EEG	Arousal.txt	3
+22264	30	Stage 1	Sleep Profile.txt	n/a
+22288.5	3	Arousal EEG	Arousal.txt	3
+22293.5	4.5	Arousal EEG	Arousal.txt	5
+22294	30	Stage 1	Sleep Profile.txt	n/a
+22323.496	0.75	Spindle	Spindle  K.txt	750
+22324	30	Stage 1	Sleep Profile.txt	n/a
+22354	30	Stage 2	Sleep Profile.txt	n/a
+22354.246	1.5	Spindle	Spindle  K.txt	1500
+22357.496	0.5	Spindle	Spindle  K.txt	500
+22358.996	0.5	Spindle	Spindle  K.txt	500
+22366	3	Arousal EEG	Arousal.txt	3
+22366.431	0.509	K-Complex	Spindle  K.txt	508
+22372.246	0.5	Spindle	Spindle  K.txt	500
+22384	30	Stage 1	Sleep Profile.txt	n/a
+22395	3	Arousal EEG	Arousal.txt	3
+22414	30	Stage 1	Sleep Profile.txt	n/a
+22444	30	Stage 2	Sleep Profile.txt	n/a
+22448.746	0.5	Spindle	Spindle  K.txt	500
+22457	3.5	Arousal EEG	Arousal.txt	4
+22461.496	1	Spindle	Spindle  K.txt	1000
+22465.746	0.5	Spindle	Spindle  K.txt	500
+22474	30	Stage 2	Sleep Profile.txt	n/a
+22491.246	0.75	Spindle	Spindle  K.txt	750
+22493.746	0.75	Spindle	Spindle  K.txt	750
+22501.246	0.5	Spindle	Spindle  K.txt	500
+22504	30	Stage 2	Sleep Profile.txt	n/a
+22519.746	0.5	Spindle	Spindle  K.txt	500
+22528.996	0.5	Spindle	Spindle  K.txt	500
+22534	30	Stage 1	Sleep Profile.txt	n/a
+22557.246	0.5	Spindle	Spindle  K.txt	500
+22564	30	Stage 2	Sleep Profile.txt	n/a
+22565.496	0.5	Spindle	Spindle  K.txt	500
+22579.246	0.5	Spindle	Spindle  K.txt	500
+22594	30	Stage 1	Sleep Profile.txt	n/a
+22623.5	3	Arousal EEG	Arousal.txt	3
+22624	30	Movement	Sleep Profile.txt	n/a
+22627.246	0.5	Spindle	Spindle  K.txt	500
+22637.746	0.5	Spindle	Spindle  K.txt	500
+22654	30	Stage 2	Sleep Profile.txt	n/a
+22654.746	0.5	Spindle	Spindle  K.txt	500
+22662.246	0.5	Spindle	Spindle  K.txt	500
+22672.746	0.75	Spindle	Spindle  K.txt	750
+22677.246	1.25	Spindle	Spindle  K.txt	1250
+22684	30	Stage 2	Sleep Profile.txt	n/a
+22685.496	0.75	Spindle	Spindle  K.txt	750
+22713.996	0.75	Spindle	Spindle  K.txt	750
+22714	30	Stage 2	Sleep Profile.txt	n/a
+22718.746	0.5	Spindle	Spindle  K.txt	500
+22726.246	0.75	Spindle	Spindle  K.txt	750
+22732.746	0.5	Spindle	Spindle  K.txt	500
+22733.746	0.5	Spindle	Spindle  K.txt	500
+22744	30	Stage 1	Sleep Profile.txt	n/a
+22755.496	0.5	Spindle	Spindle  K.txt	500
+22774	30	Stage 1	Sleep Profile.txt	n/a
+22800.496	0.5	Spindle	Spindle  K.txt	500
+22804	30	Stage 1	Sleep Profile.txt	n/a
+22817.996	0.5	Spindle	Spindle  K.txt	500
+22834	30	Stage 2	Sleep Profile.txt	n/a
+22835.496	0.5	Spindle	Spindle  K.txt	500
+22840.06	0.45	K-Complex	Spindle  K.txt	450
+22864	30	Stage 2	Sleep Profile.txt	n/a
+22871.746	0.5	Spindle	Spindle  K.txt	500
+22883.246	0.5	Spindle	Spindle  K.txt	500
+22889.996	0.5	Spindle	Spindle  K.txt	500
+22894	30	Stage 1	Sleep Profile.txt	n/a
+22899.996	0.5	Spindle	Spindle  K.txt	500
+22902.5	3.5	Arousal EEG	Arousal.txt	4
+22924	30	Stage 1	Sleep Profile.txt	n/a
+22929.5	3	Arousal EEG	Arousal.txt	3
+22954	30	Stage 1	Sleep Profile.txt	n/a
+22984	30	Stage 1	Sleep Profile.txt	n/a
+22996.496	0.5	Spindle	Spindle  K.txt	500
+23014	30	Stage 1	Sleep Profile.txt	n/a
+23044	30	Stage 1	Sleep Profile.txt	n/a
+23045.496	0.5	Spindle	Spindle  K.txt	500
+23074	30	Stage 1	Sleep Profile.txt	n/a
+23104	30	Stage 1	Sleep Profile.txt	n/a
+23127	4.5	Arousal EEG	Arousal.txt	5
+23134	30	Stage 2	Sleep Profile.txt	n/a
+23139.246	0.75	Spindle	Spindle  K.txt	750
+23154.996	0.5	Spindle	Spindle  K.txt	500
+23164	30	Stage 1	Sleep Profile.txt	n/a
+23174.189	0.364	K-Complex	Spindle  K.txt	364
+23194	30	Stage 2	Sleep Profile.txt	n/a
+23217.517	0.497	K-Complex	Spindle  K.txt	496
+23219.5	4	Arousal EEG	Arousal.txt	4
+23223.996	0.5	Spindle	Spindle  K.txt	500
+23224	30	Stage 2	Sleep Profile.txt	n/a
+23233.496	0.5	Spindle	Spindle  K.txt	500
+23254	30	Stage 1	Sleep Profile.txt	n/a
+23284	30	Stage 1	Sleep Profile.txt	n/a
+23310.5	4	Arousal EEG	Arousal.txt	4
+23314	30	Stage 1	Sleep Profile.txt	n/a
+23337.496	0.5	Spindle	Spindle  K.txt	500
+23344	30	Stage 2	Sleep Profile.txt	n/a
+23350.888	0.493	K-Complex	Spindle  K.txt	492
+23374	30	Stage 2	Sleep Profile.txt	n/a
+23404	30	Stage 2	Sleep Profile.txt	n/a
+23410.996	0.5	Spindle	Spindle  K.txt	500
+23411.746	0.5	Spindle	Spindle  K.txt	500
+23434	30	Stage 1	Sleep Profile.txt	n/a
+23464	30	Stage 2	Sleep Profile.txt	n/a
+23487.496	0.5	Spindle	Spindle  K.txt	500
+23492.996	0.5	Spindle	Spindle  K.txt	500
+23494	30	Stage 2	Sleep Profile.txt	n/a
+23500.246	0.5	Spindle	Spindle  K.txt	500
+23504.5	3	Arousal EEG	Arousal.txt	3
+23508.996	0.5	Spindle	Spindle  K.txt	500
+23514.996	0.75	Spindle	Spindle  K.txt	750
+23524	30	Stage 2	Sleep Profile.txt	n/a
+23528.533	0.321	K-Complex	Spindle  K.txt	321
+23554	30	Stage 3	Sleep Profile.txt	n/a
+23557.469	10.527	Arousal EMG	Arousal.txt	11
+23584	30	Stage 2	Sleep Profile.txt	n/a
+23614	30	Stage 2	Sleep Profile.txt	n/a
+23644	30	Stage 1	Sleep Profile.txt	n/a
+23669.5	3.5	Arousal EEG	Arousal.txt	4
+23674	30	Stage 2	Sleep Profile.txt	n/a
+23674.746	0.5	Spindle	Spindle  K.txt	500
+23684.496	0.5	Spindle	Spindle  K.txt	500
+23693.496	0.75	Spindle	Spindle  K.txt	750
+23704	30	Stage 2	Sleep Profile.txt	n/a
+23707.746	1.25	Spindle	Spindle  K.txt	1250
+23712.246	0.75	Spindle	Spindle  K.txt	750
+23732.496	0.5	Spindle	Spindle  K.txt	500
+23734	30	Stage 2	Sleep Profile.txt	n/a
+23734.5	4	Arousal EEG	Arousal.txt	4
+23748	3	Arousal EEG	Arousal.txt	3
+23764	30	Stage 2	Sleep Profile.txt	n/a
+23794	30	Stage 3	Sleep Profile.txt	n/a
+23823.5	3.5	Arousal EEG	Arousal.txt	4
+23824	30	Stage 3	Sleep Profile.txt	n/a
+23854	30	Stage 3	Sleep Profile.txt	n/a
+23884	30	Stage 3	Sleep Profile.txt	n/a
+23914	30	Stage 3	Sleep Profile.txt	n/a
+23940.5	3.5	Arousal EEG	Arousal.txt	4
+23944	30	Stage 2	Sleep Profile.txt	n/a
+23963.996	0.5	Spindle	Spindle  K.txt	500
+23974	30	Stage 3	Sleep Profile.txt	n/a
+23993.996	0.5	Spindle	Spindle  K.txt	500
+23997.746	0.5	Spindle	Spindle  K.txt	500
+24004	30	Stage 3	Sleep Profile.txt	n/a
+24022.197	0.555	K-Complex	Spindle  K.txt	555
+24034	30	Stage 3	Sleep Profile.txt	n/a
+24056.246	0.5	Spindle	Spindle  K.txt	500
+24064	30	Stage 3	Sleep Profile.txt	n/a
+24094	30	Stage 2	Sleep Profile.txt	n/a
+24124	30	Stage 3	Sleep Profile.txt	n/a
+24133.996	0.5	Spindle	Spindle  K.txt	500
+24154	30	Stage 3	Sleep Profile.txt	n/a
+24184	30	Stage 3	Sleep Profile.txt	n/a
+24214	30	Stage 3	Sleep Profile.txt	n/a
+24220.496	0.5	Spindle	Spindle  K.txt	500
+24244	30	Stage 3	Sleep Profile.txt	n/a
+24261	4	Arousal EEG	Arousal.txt	4
+24266.283	0.333	K-Complex	Spindle  K.txt	332
+24268.5	3	Arousal EEG	Arousal.txt	3
+24274	30	Stage 3	Sleep Profile.txt	n/a
+24286.996	0.75	Spindle	Spindle  K.txt	750
+24304	30	Stage 2	Sleep Profile.txt	n/a
+24312.746	0.5	Spindle	Spindle  K.txt	500
+24319	3	Arousal EEG	Arousal.txt	3
+24334	30	Stage 3	Sleep Profile.txt	n/a
+24351.912	0.403	K-Complex	Spindle  K.txt	403
+24364	30	Stage 3	Sleep Profile.txt	n/a
+24394	30	Stage 3	Sleep Profile.txt	n/a
+24402.242	3.071	Arousal EMG	Arousal.txt	3
+24424	30	Stage 3	Sleep Profile.txt	n/a
+24427.746	0.5	Spindle	Spindle  K.txt	500
+24429	3.5	Arousal EEG	Arousal.txt	4
+24454	30	Stage 2	Sleep Profile.txt	n/a
+24484	30	Stage 2	Sleep Profile.txt	n/a
+24498.996	1.75	Spindle	Spindle  K.txt	1750
+24500.996	1.5	Spindle	Spindle  K.txt	1500
+24514	30	Stage 3	Sleep Profile.txt	n/a
+24544	30	Stage 2	Sleep Profile.txt	n/a
+24557.996	0.5	Spindle	Spindle  K.txt	500
+24574	30	Stage 1	Sleep Profile.txt	n/a
+24597.5	3	Arousal EEG	Arousal.txt	3
+24604	30	Stage 3	Sleep Profile.txt	n/a
+24622.246	0.5	Spindle	Spindle  K.txt	500
+24629.996	0.5	Spindle	Spindle  K.txt	500
+24631.996	0.5	Spindle	Spindle  K.txt	500
+24634	30	Stage 2	Sleep Profile.txt	n/a
+24640.246	0.5	Spindle	Spindle  K.txt	500
+24662.246	0.75	Spindle	Spindle  K.txt	750
+24664	30	Stage 2	Sleep Profile.txt	n/a
+24665.246	0.75	Spindle	Spindle  K.txt	750
+24674	3	Arousal EEG	Arousal.txt	3
+24694	30	Stage 2	Sleep Profile.txt	n/a
+24694.996	0.75	Spindle	Spindle  K.txt	750
+24724	30	Rem	Sleep Profile.txt	n/a
+24727	3	REM	REM.txt	81
+24754	3	Arousal EEG	Arousal.txt	3
+24754	30	Rem	Sleep Profile.txt	n/a
+24772.996	5.043	Arousal EMG	Arousal.txt	5
+24784	30	Rem	Sleep Profile.txt	n/a
+24793	3	Arousal EEG	Arousal.txt	3
+24802.246	12.77	Arousal EMG	Arousal.txt	13
+24814	30	Rem	Sleep Profile.txt	n/a
+24815.367	6.446	Arousal EMG	Arousal.txt	6
+24821.828	10.473	Arousal EMG	Arousal.txt	10
+24832.312	4.223	Arousal EMG	Arousal.txt	4
+24842.746	0.5	Spindle	Spindle  K.txt	500
+24844	30	Rem	Sleep Profile.txt	n/a
+24844.996	0.5	Spindle	Spindle  K.txt	500
+24863.746	3.809	Arousal EMG	Arousal.txt	4
+24868.422	5.586	Arousal EMG	Arousal.txt	6
+24870.496	0.5	Spindle	Spindle  K.txt	500
+24874	30	Rem	Sleep Profile.txt	n/a
+24874.016	4.863	Arousal EMG	Arousal.txt	5
+24882.246	0.5	Spindle	Spindle  K.txt	500
+24887.496	0.5	Spindle	Spindle  K.txt	500
+24889.384	0.31	K-Complex	Spindle  K.txt	309
+24901.496	0.5	Spindle	Spindle  K.txt	500
+24904	30	Rem	Sleep Profile.txt	n/a
+24907	3	REM	REM.txt	49
+24931.5	3	Arousal EEG	Arousal.txt	3
+24934	30	Stage 2	Sleep Profile.txt	n/a
+24940.996	1	Spindle	Spindle  K.txt	1000
+24962.246	0.5	Spindle	Spindle  K.txt	500
+24964	30	Stage 2	Sleep Profile.txt	n/a
+24974.246	0.5	Spindle	Spindle  K.txt	500
+24994	30	Stage 1	Sleep Profile.txt	n/a
+25018.996	0.75	Spindle	Spindle  K.txt	750
+25024	30	Stage 2	Sleep Profile.txt	n/a
+25027.746	0.75	Spindle	Spindle  K.txt	750
+25053.996	1.25	Spindle	Spindle  K.txt	1250
+25054	30	Stage 1	Sleep Profile.txt	n/a
+25084	30	Stage 2	Sleep Profile.txt	n/a
+25086.746	0.5	Spindle	Spindle  K.txt	500
+25098.246	0.5	Spindle	Spindle  K.txt	500
+25114	30	Stage 2	Sleep Profile.txt	n/a
+25118.246	0.5	Spindle	Spindle  K.txt	500
+25122.246	0.5	Spindle	Spindle  K.txt	500
+25144	30	Stage 2	Sleep Profile.txt	n/a
+25169.496	0.5	Spindle	Spindle  K.txt	500
+25174	30	Stage 2	Sleep Profile.txt	n/a
+25204	30	Stage 2	Sleep Profile.txt	n/a
+25208	4	Arousal EEG	Arousal.txt	4
+25234	30	Stage 2	Sleep Profile.txt	n/a
+25242	4	Arousal EEG	Arousal.txt	4
+25264	30	Stage 2	Sleep Profile.txt	n/a
+25267.996	0.5	Spindle	Spindle  K.txt	500
+25286.5	3	Arousal EEG	Arousal.txt	3
+25294	30	Wake	Sleep Profile.txt	n/a
+25297	3	REM	REM.txt	46
+25324	30	Stage 2	Sleep Profile.txt	n/a
+25326.996	0.5	Spindle	Spindle  K.txt	500
+25330.996	0.5	Spindle	Spindle  K.txt	500
+25354	30	Stage 2	Sleep Profile.txt	n/a
+25363.996	0.5	Spindle	Spindle  K.txt	500
+25370.496	0.5	Spindle	Spindle  K.txt	500
+25373.496	0.5	Spindle	Spindle  K.txt	500
+25376.746	0.5	Spindle	Spindle  K.txt	500
+25380.246	0.75	Spindle	Spindle  K.txt	750
+25384	30	Stage 2	Sleep Profile.txt	n/a
+25406.496	0.5	Spindle	Spindle  K.txt	500
+25414	30	Stage 2	Sleep Profile.txt	n/a
+25418.746	0.5	Spindle	Spindle  K.txt	500
+25419	3	Arousal EEG	Arousal.txt	3
+25440.406	4.282	Arousal EMG	Arousal.txt	4
+25444	30	Stage 2	Sleep Profile.txt	n/a
+25452.996	0.75	Spindle	Spindle  K.txt	750
+25469.246	0.5	Spindle	Spindle  K.txt	500
+25474	30	Stage 1	Sleep Profile.txt	n/a
+25500.996	0.5	Spindle	Spindle  K.txt	500
+25501.5	3	Arousal EEG	Arousal.txt	3
+25504	30	Stage 2	Sleep Profile.txt	n/a
+25504.996	0.5	Spindle	Spindle  K.txt	500
+25518.746	0.75	Spindle	Spindle  K.txt	750
+25534	30	Stage 2	Sleep Profile.txt	n/a
+25563.996	0.5	Spindle	Spindle  K.txt	500
+25564	30	Stage 2	Sleep Profile.txt	n/a
+25576.746	0.5	Spindle	Spindle  K.txt	500
+25589.996	0.75	Spindle	Spindle  K.txt	750
+25592.246	0.5	Spindle	Spindle  K.txt	500
+25594	30	Stage 2	Sleep Profile.txt	n/a
+25600.746	0.5	Spindle	Spindle  K.txt	500
+25624	30	Stage 2	Sleep Profile.txt	n/a
+25626.996	0.75	Spindle	Spindle  K.txt	750
+25631.496	0.75	Spindle	Spindle  K.txt	750
+25635.746	0.75	Spindle	Spindle  K.txt	750
+25645	4.5	Arousal EEG	Arousal.txt	5
+25652.246	0.5	Spindle	Spindle  K.txt	500
+25654	30	Stage 2	Sleep Profile.txt	n/a
+25677.746	0.5	Spindle	Spindle  K.txt	500
+25684	30	Stage 2	Sleep Profile.txt	n/a
+25689.746	0.75	Spindle	Spindle  K.txt	750
+25699.496	0.75	Spindle	Spindle  K.txt	750
+25714	30	Stage 2	Sleep Profile.txt	n/a
+25718.996	0.75	Spindle	Spindle  K.txt	750
+25721.246	0.5	Spindle	Spindle  K.txt	500
+25725.996	0.75	Spindle	Spindle  K.txt	750
+25743.996	0.5	Spindle	Spindle  K.txt	500
+25744	30	Stage 2	Sleep Profile.txt	n/a
+25774	30	Stage 3	Sleep Profile.txt	n/a
+25779	3.5	Arousal EEG	Arousal.txt	4
+25804	30	Stage 2	Sleep Profile.txt	n/a
+25805.246	0.5	Spindle	Spindle  K.txt	500
+25810.246	0.5	Spindle	Spindle  K.txt	500
+25813.996	0.5	Spindle	Spindle  K.txt	500
+25834	30	Stage 1	Sleep Profile.txt	n/a
+25854.246	0.5	Spindle	Spindle  K.txt	500
+25864	30	Stage 2	Sleep Profile.txt	n/a
+25894	30	Stage 3	Sleep Profile.txt	n/a
+25924	30	Stage 2	Sleep Profile.txt	n/a
+25938.496	0.5	Spindle	Spindle  K.txt	500
+25942.996	0.75	Spindle	Spindle  K.txt	750
+25954	30	Stage 2	Sleep Profile.txt	n/a
+25982.5	3.5	Arousal EEG	Arousal.txt	4
+25984	30	Stage 2	Sleep Profile.txt	n/a
+25995	3	Arousal EEG	Arousal.txt	3
+26007	3	Arousal EEG	Arousal.txt	3
+26014	30	Stage 2	Sleep Profile.txt	n/a
+26018.5	3	Arousal EEG	Arousal.txt	3
+26030.746	1	Spindle	Spindle  K.txt	1000
+26036.5	3	Arousal EEG	Arousal.txt	3
+26043.746	0.75	Spindle	Spindle  K.txt	750
+26044	30	Stage 2	Sleep Profile.txt	n/a
+26058.496	0.5	Spindle	Spindle  K.txt	500
+26062.996	0.5	Spindle	Spindle  K.txt	500
+26074	30	Stage 2	Sleep Profile.txt	n/a
+26083.746	0.5	Spindle	Spindle  K.txt	500
+26087.996	0.5	Spindle	Spindle  K.txt	500
+26101.246	0.5	Spindle	Spindle  K.txt	500
+26104	30	Stage 2	Sleep Profile.txt	n/a
+26132	3	Arousal EEG	Arousal.txt	3
+26134	30	Stage 2	Sleep Profile.txt	n/a
+26154.246	1	Spindle	Spindle  K.txt	1000
+26164	30	Stage 2	Sleep Profile.txt	n/a
+26181.746	0.5	Spindle	Spindle  K.txt	500
+26194	30	Stage 2	Sleep Profile.txt	n/a
+26199	3	Arousal EEG	Arousal.txt	3
+26208.5	3	Arousal EEG	Arousal.txt	3
+26209.496	0.5	Spindle	Spindle  K.txt	500
+26224	30	Stage 2	Sleep Profile.txt	n/a
+26237.244	0.305	K-Complex	Spindle  K.txt	305
+26240.996	1	Spindle	Spindle  K.txt	1000
+26242.996	0.5	Spindle	Spindle  K.txt	500
+26254	30	Stage 1	Sleep Profile.txt	n/a
+26273.246	0.5	Spindle	Spindle  K.txt	500
+26284	30	Stage 1	Sleep Profile.txt	n/a
+26314	30	Stage 1	Sleep Profile.txt	n/a
+26318.746	0.5	Spindle	Spindle  K.txt	500
+26344	30	Movement	Sleep Profile.txt	n/a
+26349.996	0.5	Spindle	Spindle  K.txt	500
+26358.746	0.5	Spindle	Spindle  K.txt	500
+26371.738	8.305	Arousal EMG	Arousal.txt	8
+26374	30	Stage 2	Sleep Profile.txt	n/a
+26387.496	0.5	Spindle	Spindle  K.txt	500
+26389.746	0.5	Spindle	Spindle  K.txt	500
+26392	3	REM	REM.txt	154
+26393.996	0.5	Spindle	Spindle  K.txt	500
+26404	30	Stage 1	Sleep Profile.txt	n/a
+26434	30	Stage 1	Sleep Profile.txt	n/a
+26464	30	Stage 1	Sleep Profile.txt	n/a
+26464.5	3.5	Arousal EEG	Arousal.txt	4
+26494	30	Rem	Sleep Profile.txt	n/a
+26497	3	REM	REM.txt	64
+26500	3	REM	REM.txt	69
+26524	30	Rem	Sleep Profile.txt	n/a
+26527	3	REM	REM.txt	200
+26554	30	Rem	Sleep Profile.txt	n/a
+26583	3	Arousal EEG	Arousal.txt	3
+26584	30	Rem	Sleep Profile.txt	n/a
+26614	30	Rem	Sleep Profile.txt	n/a
+26620	3	Arousal EEG	Arousal.txt	3
+26627.695	11.645	Arousal EMG	Arousal.txt	12
+26638.295	0.407	K-Complex	Spindle  K.txt	407
+26644	30	Rem	Sleep Profile.txt	n/a
+26674	30	Rem	Sleep Profile.txt	n/a
+26680	3	REM	REM.txt	122
+26704	30	Rem	Sleep Profile.txt	n/a
+26707	3	REM	REM.txt	127
+26711	3.5	Arousal EEG	Arousal.txt	4
+26734	30	Rem	Sleep Profile.txt	n/a
+26764	30	Rem	Sleep Profile.txt	n/a
+26794	30	Rem	Sleep Profile.txt	n/a
+26799	3	Arousal EEG	Arousal.txt	3
+26824	30	Rem	Sleep Profile.txt	n/a
+26854	30	Rem	Sleep Profile.txt	n/a
+26884	30	Rem	Sleep Profile.txt	n/a
+26892	4	Arousal EEG	Arousal.txt	4
+26899	3	REM	REM.txt	57
+26901.5	3.5	Arousal EEG	Arousal.txt	4
+26914	30	Rem	Sleep Profile.txt	n/a
+26935	3	REM	REM.txt	54
+26938	3	REM	REM.txt	58
+26944	30	Rem	Sleep Profile.txt	n/a
+26953	3	REM	REM.txt	78
+26956	3	REM	REM.txt	51
+26971	3	REM	REM.txt	231
+26974	30	Rem	Sleep Profile.txt	n/a
+26983	3	REM	REM.txt	67
+26986	3	REM	REM.txt	111
+27001	3	REM	REM.txt	45
+27004	30	Rem	Sleep Profile.txt	n/a
+27007	3	REM	REM.txt	65
+27010	3	REM	REM.txt	91
+27013	3	REM	REM.txt	100
+27013	4.5	Arousal EEG	Arousal.txt	5
+27019	3	REM	REM.txt	110
+27031	3	REM	REM.txt	52
+27034	30	Rem	Sleep Profile.txt	n/a
+27040	3	REM	REM.txt	48
+27043	3.5	Arousal EEG	Arousal.txt	4
+27064	30	Rem	Sleep Profile.txt	n/a
+27088	3	REM	REM.txt	45
+27094	30	Rem	Sleep Profile.txt	n/a
+27100	3	REM	REM.txt	75
+27113.605	3.469	Arousal EMG	Arousal.txt	3
+27117.5	3.5	Arousal EEG	Arousal.txt	4
+27124	30	Rem	Sleep Profile.txt	n/a
+27136	3	REM	REM.txt	80
+27154	30	Rem	Sleep Profile.txt	n/a
+27175	3	REM	REM.txt	134
+27184	30	Rem	Sleep Profile.txt	n/a
+27187	3	REM	REM.txt	124
+27193	3	REM	REM.txt	59
+27211	3	REM	REM.txt	110
+27214	30	Rem	Sleep Profile.txt	n/a
+27226	3	REM	REM.txt	118
+27244	30	Rem	Sleep Profile.txt	n/a
+27253	3	REM	REM.txt	70
+27274	30	Rem	Sleep Profile.txt	n/a
+27292	3	REM	REM.txt	70
+27295	3	REM	REM.txt	85
+27304	30	Stage 1	Sleep Profile.txt	n/a
+27334	30	Stage 1	Sleep Profile.txt	n/a
+27364	30	Stage 1	Sleep Profile.txt	n/a
+27394	3	REM	REM.txt	61
+27394	30	Movement	Sleep Profile.txt	n/a
+27398.996	0.5	Spindle	Spindle  K.txt	500
+27405.648	0.676	Blink	REM.txt	405
+27424	30	Stage 1	Sleep Profile.txt	n/a
+27454	30	Stage 2	Sleep Profile.txt	n/a
+27477.246	0.5	Spindle	Spindle  K.txt	500
+27483.496	0.5	Spindle	Spindle  K.txt	500
+27484	30	Stage 1	Sleep Profile.txt	n/a
+27514	30	Stage 1	Sleep Profile.txt	n/a
+27544	30	Stage 1	Sleep Profile.txt	n/a
+27574	30	Stage 1	Sleep Profile.txt	n/a
+27604	30	Stage 1	Sleep Profile.txt	n/a
+27620	3.5	Arousal EEG	Arousal.txt	4
+27634	30	Stage 1	Sleep Profile.txt	n/a
+27636	5	Arousal EEG	Arousal.txt	5
+27664	30	Stage 1	Sleep Profile.txt	n/a
+27664.746	0.5	Spindle	Spindle  K.txt	500
+27694	30	Stage 1	Sleep Profile.txt	n/a
+27695	4.5	Arousal EEG	Arousal.txt	5
+27724	3	REM	REM.txt	62
+27724	30	Rem	Sleep Profile.txt	n/a
+27751.5	4	Arousal EEG	Arousal.txt	4
+27754	30	Rem	Sleep Profile.txt	n/a
+27784	30	Rem	Sleep Profile.txt	n/a
+27814	30	Rem	Sleep Profile.txt	n/a
+27826	3	REM	REM.txt	57
+27844	30	Rem	Sleep Profile.txt	n/a
+27854	6.5	Arousal EEG	Arousal.txt	7
+27871	3	REM	REM.txt	86
+27874	30	Rem	Sleep Profile.txt	n/a
+27898	3	REM	REM.txt	91
+27901	3	REM	REM.txt	68
+27904	3	REM	REM.txt	90
+27904	30	Rem	Sleep Profile.txt	n/a
+27934	30	Stage 1	Sleep Profile.txt	n/a
+27964	30	Stage 1	Sleep Profile.txt	n/a
+27979.5	3	Arousal EEG	Arousal.txt	3
+27994	30	Stage 1	Sleep Profile.txt	n/a
+28003	4	Arousal EEG	Arousal.txt	4
+28024	30	Stage 1	Sleep Profile.txt	n/a
+28054	30	Stage 1	Sleep Profile.txt	n/a
+28084	30	Stage 1	Sleep Profile.txt	n/a
+28102.5	3	Arousal EEG	Arousal.txt	3
+28114	30	Stage 1	Sleep Profile.txt	n/a
+28144	30	Rem	Sleep Profile.txt	n/a
+28150	3	REM	REM.txt	58
+28174	30	Rem	Sleep Profile.txt	n/a
+28204	30	Rem	Sleep Profile.txt	n/a
+28234	30	Rem	Sleep Profile.txt	n/a
+28264	30	Rem	Sleep Profile.txt	n/a
+28294	3	Arousal EEG	Arousal.txt	3
+28294	3	REM	REM.txt	90
+28294	30	Rem	Sleep Profile.txt	n/a
+28305	3	Arousal EEG	Arousal.txt	3
+28324	30	Stage 1	Sleep Profile.txt	n/a
+28354	30	Stage 1	Sleep Profile.txt	n/a
+28384	30	Stage 1	Sleep Profile.txt	n/a
+28414	30	Stage 1	Sleep Profile.txt	n/a
+28418.746	0.5	Spindle	Spindle  K.txt	500
+28444	30	Stage 1	Sleep Profile.txt	n/a
+28474	30	Stage 1	Sleep Profile.txt	n/a
+28475.746	0.5	Spindle	Spindle  K.txt	500
+28504	30	Stage 1	Sleep Profile.txt	n/a
+28523.5	3	Arousal EEG	Arousal.txt	3
+28534	30	Stage 1	Sleep Profile.txt	n/a
+28564	30	Stage 1	Sleep Profile.txt	n/a
+28574.246	0.5	Spindle	Spindle  K.txt	500
+28594	30	Stage 1	Sleep Profile.txt	n/a
+28624	30	Stage 2	Sleep Profile.txt	n/a
+28630.746	1.25	Spindle	Spindle  K.txt	1250
+28638.496	0.5	Spindle	Spindle  K.txt	500
+28654	30	Stage 1	Sleep Profile.txt	n/a
+28684	30	Stage 1	Sleep Profile.txt	n/a
+28714	30	Stage 1	Sleep Profile.txt	n/a
+28744	30	Stage 1	Sleep Profile.txt	n/a
+28755.996	0.5	Spindle	Spindle  K.txt	500

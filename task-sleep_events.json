@@ -1,0 +1,41 @@
+{
+  "onset": {
+    "Description": "Event onset relative to EDF recording start (t = 0 s)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration clipped to [0, RecordingDuration]",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Scored sleep stage or transient microstructure event exported by SOMNOmedics DOMINO / SOMNOscreen plus in PSG_Outputs.rar",
+    "Levels": {
+      "Wake": "30 s epoch scored as wakefulness (Sleep Profile.txt)",
+      "Stage 1": "30 s epoch scored as non-REM sleep stage 1 (Sleep Profile.txt)",
+      "Stage 2": "30 s epoch scored as non-REM sleep stage 2 (Sleep Profile.txt)",
+      "Stage 3": "30 s epoch scored as non-REM slow-wave sleep stage 3 (Sleep Profile.txt)",
+      "Stage 4": "30 s epoch scored as non-REM slow-wave sleep stage 4 (Sleep Profile.txt)",
+      "Rem": "30 s epoch scored as rapid eye movement (REM) sleep (Sleep Profile.txt)",
+      "Movement": "30 s epoch scored as movement time (Sleep Profile.txt)",
+      "A": "Initial pre-lights-off / artefact epoch code 'A' in SOMNOmedics Sleep Profile.txt",
+      "Arousal EEG": "EEG cortical micro-arousal event (Arousal.txt)",
+      "Arousal EMG": "EMG-associated arousal event (Arousal.txt)",
+      "REM": "Rapid eye movement event detected on EOG channels (REM.txt)",
+      "Blink": "Ocular blink event detected on EOG channels (REM.txt)",
+      "Spindle": "Sleep spindle event detected by SOMNOmedics Spindel module (Spindle  K.txt)",
+      "K-Complex": "K-complex event detected by SOMNOmedics Spindel module (Spindle  K.txt)"
+    }
+  },
+  "source_file": {
+    "Description": "Upstream SOMNOmedics export file inside PSG_Outputs.rar from which the event row was extracted",
+    "Levels": {
+      "Sleep Profile.txt": "30 s sleep-stage hypnogram export (SchlafProfil\\profil)",
+      "Arousal.txt": "Cortical/EMG arousal interval export (SchlafFFT\\MA)",
+      "REM.txt": "EOG rapid eye movement and blink interval export (EOG\\REM)",
+      "Spindle  K.txt": "Sleep spindle and K-complex interval export (Spindel\\spindel)"
+    }
+  },
+  "upstream_value": {
+    "Description": "Numeric value reported in column 2 of the upstream SOMNOmedics interval file: rounded duration in s for Arousal.txt, EOG amplitude in uV for REM.txt, duration in ms for Spindle  K.txt, or n/a for Sleep Profile.txt"
+  }
+}

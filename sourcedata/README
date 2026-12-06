@@ -1,0 +1,15 @@
+# Upstream source manifest (`10.17632/3hx58k232n.4`)
+
+Source deposit: Mohammad Rezaei, Hiwa Mohammadi, and Habibolah Khazaie, "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects", Mendeley Data v4, https://doi.org/10.17632/3hx58k232n.4 (`https://data.mendeley.com/datasets/3hx58k232n/4`, `CC-BY-4.0`).
+
+## Converted upstream files
+
+- `Normal_Subject_01.edf` .. `Normal_Subject_11.edf` and `Raw_Signal_Psycophysiological_Insomnia_01.edf` .. `Raw_Signal_Psycophysiological_Insomnia_11.edf` (22 EDF files, 24 channels at 256 Hz): converted to `sub-normal01..11/eeg/*_task-sleep_eeg.edf` and `sub-insomnia01..11/eeg/*_task-sleep_eeg.edf` with EDF header `patient_id`, `recording_id`, `startdate` (`01.01.85`), and `starttime` (`00.00.00`) anonymized.
+- `PSG_Outputs.rar` (6,995,033 bytes; 22 subject folders): `Sleep Profile.txt`, `Arousal.txt`, `REM.txt`, and `Spindle  K.txt` in all 22 folders converted to `sub-*/eeg/*_task-sleep_events.tsv`.
+- `PSG_Psycho_Normal.xlsx` (26,029 bytes; 22 rows x 111 columns): de-identified demographics and PSG summary metrics converted to `participants.tsv` and `participants.json` (matched 1-to-1 to the EDF files via recording date and verified against scored TST).
+
+## Upstream files and columns omitted from BIDS
+
+- `Year`, `Month`, and `Day` recording-date columns in `PSG_Psycho_Normal.xlsx` (omitted for participant de-identification), along with granular item-level questionnaire sub-scores, reproductive/gynecological history columns, and redundant clinical sub-columns.
+- Continuous 0.5 s / 30 s derived spectral-band and stage-reliability text exports inside `PSG_Outputs.rar`: `Alpha+Beta FFT.txt`, `Delta FFT.txt`, `Sigma FFT.txt`, and `Sleep Profile Reliability.txt`.
+- Precomputed MATLAB spectral density archives `PSD_Normal_Subjects.zip` (569.3 MB) and `PSD_Psycophysiological_Insomnia.zip` (560.1 MB), nonlinear Poincaré summary workbook `Poincare_Result.xlsx` (11.0 KB), and MATLAB helper scripts `Matlab_Codes.rar` (1.7 KB: `Delta_Theta_Alpha_Beta_Calc.m`, `poincare.m`, `Power_Spectural_Density_Calculate.m`).

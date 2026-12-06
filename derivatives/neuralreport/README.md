@@ -5,7 +5,7 @@ Automated signal quality and feasibility summary for `EEG/EOG/EMG data from a cr
 - **QC Status**: PASSED
 - **Modality**: EEG
 - **Tier**: light
-- **NeuralReport Mode**: route_study+validate_study
+- **NeuralReport Mode**: metadata_timeline_qc
 - **Subjects Analyzed**: 22
 - **Recordings Loaded**: 22 / 22
 - **Total Recording Duration**: 176.4378 hours
