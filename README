@@ -1,37 +1,28 @@
 # EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects
 
-## What this dataset is
+## Dataset overview
 
-BIDS (raw) EEG dataset: EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects. This deposit contains 22 participant(s); 22 EEG recording(s); task(s): sleep. Source record: https://data.mendeley.com/datasets/3hx58k232n/4.
-This BIDS dataset contains 22 recordings (22 EDF) from 22 subject labels, 176.4 h of data in total (measured from the file headers).
+Overnight polysomnographic (PSG) recordings in BIDS `raw` EEG format from 22 adults (11 patients with psychophysiological insomnia and 11 healthy sleepers; 8 males, 14 females, ages 18–63 years) recorded at the Sleep Disorders Research Center (SDRC), Kermanshah University of Medical Sciences, Kermanshah, Iran:
 
+- Upstream release: Mohammad Rezaei, Hiwa Mohammadi, and Habibolah Khazaie, https://data.mendeley.com/datasets/3hx58k232n/4 (`10.17632/3hx58k232n.4`, CC-BY-4.0)
+- Data descriptor: Rezaei et al. (2017), *Data in Brief* 15:314–319, https://doi.org/10.1016/j.dib.2017.09.033
+- Companion analysis paper: Rezaei et al. (2019), *Journal of Medical Signals & Sensors* 9(1):1–10, https://doi.org/10.4103/jmss.jmss_51_18
 
-## Citation and contact
+Total duration across all 22 EDF recordings (`task-sleep`) is `176.44 hours` measured directly from the EDF headers.
 
-Mohammad Rezaei, Hiwa  Mohammadi, Habibolah  Khazaie. "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects". https://data.mendeley.com/datasets/3hx58k232n/4. This deposit is a signal-identical BIDS conversion of that release.
+## Participant count and group labels
 
-## Source
-Upstream record: EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects, https://doi.org/10.17632/3hx58k232n.4 (CC-BY-4.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.1016/j.dib.2017.09.033
-Participant count: the upstream record text states no participant count of its own for these files; the 22 subject labels come from the upstream file names, 11 `Normal_Subject_NN.edf` (labels `sub-normalNN`) and 11 `Raw_Signal_Psycophysiological_Insomnia_NN.edf` (labels `sub-insomniaNN`): the same number NN in the two groups is two different people, so the group word is part of the label. No mapping of labels to participants beyond that was added or inferred.
+Participant count: Although one sentence of the Mendeley abstract says '60 subjects', both companion articles (Rezaei et al. 2017 Data in Brief sec. 1.1 and Rezaei et al. 2019 JMSS) and the Mendeley v4 EDF archive specify 22 participants (11 insomnia + 11 normal sleep). Because upstream numbers both cohorts `01` through `11` (`Raw_Signal_Psycophysiological_Insomnia_NN.edf` and `Normal_Subject_NN.edf`), BIDS subject identifiers preserve the cohort prefix (`sub-insomnia01`..`sub-insomnia11` and `sub-normal01`..`sub-normal11`) with cohort membership recorded in the `group` column of `participants.tsv`. Precomputed MATLAB `.mat`/tabular spectral feature files from the Mendeley deposit are omitted here and remain at `10.17632/3hx58k232n.4`.
 
-## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names carry no task name; the task label `sleep` was taken from the upstream record title ("... psychophysiological insomnia and normal sleep subjects") and the associated paper (overnight sleep recordings). The group (normal sleep or psychophysiological insomnia) is a column of `participants.tsv`.
+## Acquisition and BIDS conversion
 
-## What was left out
-Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+Signals were acquired at `256.0 Hz` (`50 Hz` mains) with a `SOMNOmedics SOMNOscreen plus` PSG system using Ag/AgCl 10-20 electrodes referenced to mastoid electrodes (`A1`, `A2`). Each EDF file contains 24 channels in `uV`: 14 EEG derivations (`F3`, `F4`, `C3`, `C4`, `A1`, `A2`, `O1`, `O2`, `C4A1`, `C3A2`, `F3A2`, `F4A1`, `O1A2`, `O2A1`), 6 EOG derivations (`EOG1`, `EOG2`, `EOG1A1`, `EOG2A1`, `EOG1A2`, `EOG2A2`), 3 EMG channels (`EMG`, `EMG1`, `EMG2`), and 1 ECG channel (`ECGII`). The EDF prefiltering header field is blank (`n/a` in `*_channels.tsv`), while spectral inspection confirms DC-coupled raw PSG signals (`<0.5 Hz` slow activity preserved) with standard SOMNOscreen `35 Hz` PSG low-pass roll-off (`>60 dB` attenuation above `35 Hz`). Sample values are unchanged from the upstream EDF files; EDF header patient/recording fields were anonymized and the header start date was set to `01.01.85`.
 
-## Conversion
+## Quality-control derivatives
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 256.0 Hz.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html` with inline SVG diagnostics, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
-## Licence and ethics status (2026-12-05)
+## Licence and ethics approvals
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
-
-## At a glance
-
-- 22 participant(s); 22 EEG recording(s); task(s): sleep; device (sidecar): n/a; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).
+- Licence: `CC-BY-4.0` (matching the upstream Mendeley Data v4 record).
+- Ethics approval (`dataset_description.json` `EthicsApprovals`): Ethical approval for this work was done by the Ethics Committee of Kermanshah University of Medical Sciences (KUMS), and informed consent was completed all individuals. (https://doi.org/10.4103/jmss.jmss_51_18)

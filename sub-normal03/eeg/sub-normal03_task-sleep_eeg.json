@@ -1,18 +1,19 @@
 {
   "TaskName": "sleep",
-  "Manufacturer": "n/a",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "SOMNOmedics",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 256.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 31589.99609375,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
+  "EEGReference": "Mastoid electrodes (A1, A2)",
   "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
+  "EEGPlacementScheme": "10-20",
   "EEGChannelCount": 14,
   "EOGChannelCount": 6,
   "ECGChannelCount": 1,
   "EMGChannelCount": 3,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "SOMNOscreen plus"
 }
