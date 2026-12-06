@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects",
-  "description": "Overnight polysomnographic recordings from 22 adults, 11 with psychophysiological insomnia and 11 healthy normal sleepers, collected at the Sleep Disorders Research Center of Kermanshah University of Medical Sciences, Iran. The dataset includes EEG, EOG, EMG and ECG channels in EDF format, organized in BIDS. It supports studies of sleep electrophysiology and insomnia-related differences in brain activity.",
-  "methods_description": "Signals were recorded at 256 Hz with a SOMNOmedics SOMNOscreen plus PSG system using Ag/AgCl electrodes placed according to the 10-20 system and referenced to mastoid electrodes. Each recording has 24 channels: 14 EEG derivations, 6 EOG, 3 EMG and 1 ECG. Recordings were made overnight, with a total duration of about 176 hours across all participants.",
+  "description": "Overnight polysomnographic recordings from 22 adults, 11 with psychophysiological insomnia and 11 healthy normal sleepers, collected at the Sleep Disorders Research Center of Kermanshah University of Medical Sciences. The dataset includes 14 EEG, 6 EOG, 3 EMG and 1 ECG channels per recording, sampled at 256 Hz. It is organized in BIDS raw EEG format and supports comparisons of sleep physiology between insomnia patients and normal sleepers.",
+  "methods_description": "Signals were acquired at 256 Hz with a SOMNOmedics SOMNOscreen plus PSG system using Ag/AgCl electrodes placed according to the 10-20 system and referenced to the mastoids (A1, A2). Each EDF file holds 24 channels: EEG, EOG, EMG and ECG. Sample values are unchanged from the upstream EDF files, and header patient information was anonymized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,17 +15,10 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
-    },
-    {
-      "term": "insomnia"
+      "term": "polysomnography"
     },
     {
       "term": "Sleep Initiation and Maintenance Disorders",
@@ -33,18 +26,22 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007319"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "insomnia"
     },
     {
-      "term": "Electrooculography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "term": "sleep"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH"
+      "term": "EOG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "electrooculography"
+    },
+    {
+      "term": "electromyography"
     }
   ],
   "related_identifiers": [
@@ -90,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "764c20652810470aee44a0ffc9a14a54263fd16bd0c28c1dbc978f830b21e8d1"
+  "source_hash": "35e683096f6e7002e0265a5362a28b2508df66b87a3fa9089340290f406251c9"
 }
