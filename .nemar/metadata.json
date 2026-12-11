@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects",
-  "description": "Overnight polysomnographic recordings from 22 adults, 11 with psychophysiological insomnia and 11 healthy normal sleepers, collected at the Sleep Disorders Research Center of Kermanshah University of Medical Sciences. Each EDF recording contains EEG, EOG, EMG and ECG channels. The dataset includes scored sleep stages, arousals, REM events, spindles and K-complexes, plus demographic and clinical covariates such as PSQI, ESS and AHI.",
-  "methods_description": "Signals were recorded at 256 Hz with a SOMNOmedics SOMNOscreen plus PSG system using Ag/AgCl 10-20 electrodes. Each recording has 24 channels: 14 EEG, 6 EOG, 3 EMG and 1 ECG. The instrument applied a 0.1-35 Hz band-pass filter before export. Sleep stages and microstructure events were scored and converted to BIDS events files.",
+  "description": "Overnight polysomnographic recordings from 22 adults, 11 with psychophysiological insomnia and 11 normal sleepers, collected at the Sleep Disorders Research Center of Kermanshah University of Medical Sciences. The dataset contains 24-channel EEG, EOG, EMG and ECG signals sampled at 256 Hz, along with scored sleep stages, arousals, REM events, spindles and K-complexes. Participant demographics and clinical sleep summaries are also provided.",
+  "methods_description": "Signals were recorded at 256 Hz with a SOMNOmedics SOMNOscreen plus PSG system using Ag/AgCl 10-20 electrodes. The instrument applied a 0.1-35 Hz band-pass filter before export. Sleep stages, arousals, REM events, spindles and K-complexes were scored and converted into BIDS events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,16 +22,16 @@
     },
     {
       "term": "Sleep Initiation and Maintenance Disorders",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007319"
+    },
+    {
+      "term": "Sleep Stages",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012894"
     },
     {
       "term": "insomnia"
-    },
-    {
-      "term": "sleep"
-    },
-    {
-      "term": "sleep stages"
     },
     {
       "term": "EOG"
@@ -40,19 +40,10 @@
       "term": "EMG"
     },
     {
-      "term": "psychophysiological insomnia"
-    },
-    {
-      "term": "ECG"
-    },
-    {
       "term": "sleep spindles"
     },
     {
       "term": "K-complex"
-    },
-    {
-      "term": "arousal"
     }
   ],
   "related_identifiers": [
@@ -88,7 +79,7 @@
     "eeg"
   ],
   "sizes": [
-    "7.27 GB (23 files)"
+    "7.27 GB (24 files)"
   ],
   "formats": [
     ".edf",
@@ -98,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5d0c3c8e2b2e0b773be11d699c8410fae081dfa0611922e752dc8dbc2f36039a"
+  "source_hash": "c944c7b85681f3cf6718e73c1e478cc980160fbbd5731425dedd53a138d5f76c"
 }
