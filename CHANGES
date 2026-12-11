@@ -1,3 +1,6 @@
+1.0.6 2026-12-11
+  - Uploaded the missing derivatives/neuralreport/report.html object to archive storage so all 23 referenced objects match storage 1:1, pinned Version "4" on SourceDatasets, and added .gitattributes keeping future text/HTML metadata edits in regular Git.
+
 1.0.5 2026-12-06
   - Convert scored sleep stages, arousals, REMs/blinks, spindles, and K-complexes from PSG_Outputs.rar across all 22 subjects into sub-*_events.tsv and task-sleep_events.json.
   - Add de-identified demographic and PSG summary covariates from PSG_Psycho_Normal.xlsx to participants.tsv and participants.json (aligned by recording date and cross-verified against scored TST).
