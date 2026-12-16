@@ -1,3 +1,6 @@
+1.0.7 2026-12-16
+  - Regenerated real derivatives/neuralreport/ via neural_report_qc.
+
 1.0.6 2026-12-11
   - Uploaded the missing derivatives/neuralreport/report.html object to archive storage so all 23 referenced objects match storage 1:1, pinned Version "4" on SourceDatasets, and added .gitattributes keeping future text/HTML metadata edits in regular Git.
 

@@ -1,28 +1,28 @@
 {
-  "Name": "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects",
-  "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
-  "License": "CC-BY-4.0",
-  "Authors": [
-    "Mohammad Rezaei",
-    "Hiwa Mohammadi",
-    "Habibolah Khazaie"
-  ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.17632/3hx58k232n.4",
-      "URL": "https://data.mendeley.com/datasets/3hx58k232n/4",
-      "Version": "4"
-    }
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.1016/j.dib.2017.09.033",
-    "https://doi.org/10.4103/jmss.jmss_51_18",
-    "https://data.mendeley.com/datasets/3hx58k232n/4"
-  ],
-  "Version": "1.0.6",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
-  "EthicsApprovals": [
-    "Ethical approval for this work was done by the Ethics Committee of Kermanshah University of Medical Sciences (KUMS), and informed consent was completed all individuals."
-  ]
+    "Name": "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects",
+    "BIDSVersion": "1.10.0",
+    "DatasetType": "raw",
+    "License": "CC-BY-4.0",
+    "Authors": [
+        "Mohammad Rezaei",
+        "Hiwa Mohammadi",
+        "Habibolah Khazaie"
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.17632/3hx58k232n.4",
+            "URL": "https://data.mendeley.com/datasets/3hx58k232n/4",
+            "Version": "4"
+        }
+    ],
+    "ReferencesAndLinks": [
+        "https://doi.org/10.1016/j.dib.2017.09.033",
+        "https://doi.org/10.4103/jmss.jmss_51_18",
+        "https://data.mendeley.com/datasets/3hx58k232n/4"
+    ],
+    "Version": "1.0.7",
+    "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+    "EthicsApprovals": [
+        "Ethical approval for this work was done by the Ethics Committee of Kermanshah University of Medical Sciences (KUMS), and informed consent was completed all individuals."
+    ]
 }
