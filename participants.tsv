@@ -1,23 +1,23 @@
-participant_id	group	sex	age	height_cm	weight_kg	bmi	education	employment_status	marital_status	psqi_total	ess_total	stop_bang_score	tst_hours	sleep_efficiency_pct	ahi	rdi	plms_index	xlsx_row_label
-sub-insomnia01	insomnia	F	50	157	65	26.4	academic	employed	married	16	3	1	4.07	51.5	3.6	3.9	23.1	Raw_Signal_Psycophysiological_Insomnia_11
-sub-insomnia02	insomnia	F	57	162	88	33.5	high_school_diploma	employed	married	18	0	3	4.24	60.4	2.3	6.8	25.9	Raw_Signal_Psycophysiological_Insomnia_08
-sub-insomnia03	insomnia	M	53	175	85	27.8	high_school_diploma	employed	married	16	0	3	6.41	83.7	2.7	3.3	2.5	Raw_Signal_Psycophysiological_Insomnia_03
-sub-insomnia04	insomnia	F	32	162	64	24.4	academic	employed	married	15	4	1	6.54	86.3	2	2.2	0	Raw_Signal_Psycophysiological_Insomnia_09
-sub-insomnia05	insomnia	F	31	168	70	24.8	academic	unemployed	married	14	2	1	2.18	30.3	2.2	2.2	3	Raw_Signal_Psycophysiological_Insomnia_01
-sub-insomnia06	insomnia	M	41	180	90	27.8	academic	driver	married	21	1	1	6.09	80.3	4.2	10.1	4.1	Raw_Signal_Psycophysiological_Insomnia_10
-sub-insomnia07	insomnia	F	39	78	164	29	high_school_diploma	employed	code_3_unspecified	17	0	2	6.47	85	2.4	8.7	0	Raw_Signal_Psycophysiological_Insomnia_05
-sub-insomnia08	insomnia	F	62	160	52	24.2	primary	employed	married	16	0	3	1.19	16.6	6	10.6	12.8	Raw_Signal_Psycophysiological_Insomnia_02
-sub-insomnia09	insomnia	F	29	160	67	27.3	academic	employed	married	18	1	2	5.25	67.9	0.7	0.9	0	Raw_Signal_Psycophysiological_Insomnia_06
-sub-insomnia10	insomnia	F	62	165	78	28.7	academic	driver	widowed_or_divorced	12	5	2	6.47	84.9	1.3	1.6	5.2	Raw_Signal_Psycophysiological_Insomnia_07
-sub-insomnia11	insomnia	F	28	155	45	18.7	academic	employed	single	18	10	1	6.02	67.3	3.5	5.3	7.1	Raw_Signal_Psycophysiological_Insomnia_04
-sub-normal01	normal	F	57	160	80	31.2	primary	employed	married	13	4	1	7.09	89.6	0.3	9.5	0.4	Normal_Subject_01
-sub-normal02	normal	M	59	180	84	25.9	high_school_diploma	employed	married	11	3	2	7.22	92.1	4.6	5.7	3.5	Normal_Subject_02
-sub-normal03	normal	M	18	182	68	20.5	primary	employed	single	5	6	3	7.57	90.7	1.2	1.4	0.3	Normal_Subject_03
-sub-normal04	normal	M	24	189	89	24.9	academic	employed	single	7	2	1	7.08	89.4	1.4	2	1	Normal_Subject_04
-sub-normal05	normal	F	19	172	74	25	high_school_diploma	employed	single	5	8	0	6.58	87.3	5.3	8.9	0	Normal_Subject_05
-sub-normal06	normal	M	43	184	106	31.6	high_school_diploma	employed	married	4	10	5	7.44	96.9	15.9	18.1	1.7	Normal_Subject_06
-sub-normal07	normal	F	51	159	66	26.1	high_school_diploma	employed	married	6	6	4	5.33	69.4	5.4	7.2	0	Normal_Subject_07
-sub-normal08	normal	M	63	165	99	36.4	primary	shift_worker	married	2	2	4	3.32	44.3	1.7	15	50	Normal_Subject_08
-sub-normal09	normal	F	45	159	65	25.7	academic	employed	single	11	n/a	n/a	7.36	92.2	0	0.1	1.6	Normal_Subject_09
-sub-normal10	normal	F	43	160	65	25.4	primary	employed	married	4	2	3	7.46	97.3	1.9	5.3	0.5	Normal_Subject_10
-sub-normal11	normal	M	44	170	87	30.1	academic	driver	married	10	3	3	7.29	93.8	2.9	12.9	2.8	Normal_Subject_11
+participant_id	group
+sub-insomnia01	insomnia
+sub-insomnia02	insomnia
+sub-insomnia03	insomnia
+sub-insomnia04	insomnia
+sub-insomnia05	insomnia
+sub-insomnia06	insomnia
+sub-insomnia07	insomnia
+sub-insomnia08	insomnia
+sub-insomnia09	insomnia
+sub-insomnia10	insomnia
+sub-insomnia11	insomnia
+sub-normal01	normal
+sub-normal02	normal
+sub-normal03	normal
+sub-normal04	normal
+sub-normal05	normal
+sub-normal06	normal
+sub-normal07	normal
+sub-normal08	normal
+sub-normal09	normal
+sub-normal10	normal
+sub-normal11	normal

@@ -1,3 +1,6 @@
+1.0.8 2026-12-18
+  - Removed newly linked participant-level clinical/demographic columns and source-row crosswalk (xlsx_row_label) from participants.tsv/participants.json; retained participant_id and group.
+
 1.0.7 2026-12-16
   - Regenerated real derivatives/neuralreport/ via neural_report_qc.
 
