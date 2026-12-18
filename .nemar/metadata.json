@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/EOG/EMG data from a cross sectional study on psychophysiological insomnia and normal sleep subjects",
-  "description": "Overnight polysomnographic recordings from 22 adults, 11 with psychophysiological insomnia and 11 normal sleepers, collected at the Sleep Disorders Research Center, Kermanshah University of Medical Sciences. Each recording contains 24 channels of EEG, EOG, EMG and ECG sampled at 256 Hz. The dataset includes scored sleep stages, arousals, REMs, spindles and K-complexes, plus demographic and clinical covariates.",
-  "methods_description": "Signals were recorded at 256 Hz with a SOMNOmedics SOMNOscreen plus PSG system using Ag/AgCl 10-20 electrodes. The instrument applied a 0.1-35 Hz band-pass filter before export. Sleep stages and microstructure events were scored and converted to BIDS events files.",
+  "description": "Overnight polysomnographic recordings from 22 adults, 11 with psychophysiological insomnia and 11 healthy normal sleepers, collected at the Sleep Disorders Research Center of Kermanshah University of Medical Sciences. The dataset contains 24-channel EEG, EOG, EMG and ECG signals sampled at 256 Hz, with scored sleep stages, arousals, REMs, spindles and K-complexes, plus demographic and clinical covariates. It supports study of sleep microstructure and electrophysiological differences in insomnia.",
+  "methods_description": "Signals were recorded at 256 Hz with a SOMNOmedics SOMNOscreen plus PSG system using Ag/AgCl 10-20 electrodes. The instrument applied a 0.1-35 Hz band-pass before export. Sleep stages (30 s epochs), arousals, REM events, spindles and K-complexes were scored and converted to BIDS events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,39 +18,24 @@
       "term": "EEG"
     },
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH"
+      "term": "polysomnography"
     },
     {
       "term": "Sleep Initiation and Maintenance Disorders",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007319"
     },
     {
       "term": "insomnia"
     },
     {
-      "term": "psychophysiological insomnia"
-    },
-    {
       "term": "sleep stages"
-    },
-    {
-      "term": "sleep spindles"
-    },
-    {
-      "term": "K-complexes"
     },
     {
       "term": "EOG"
     },
     {
       "term": "EMG"
-    },
-    {
-      "term": "ECG"
-    },
-    {
-      "term": "sleep"
     }
   ],
   "related_identifiers": [
@@ -96,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "38b52515938d9bb99e57abd08f5925f2b7adcd07f947c4b98f6bbdda285adff8"
+  "source_hash": "b0437822675584f3d7502594beba6fb3ed4e06110fa8f210053cd3a6f1c2a266"
 }
