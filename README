@@ -29,7 +29,7 @@ All 22 subject folders in upstream `PSG_Outputs.rar` (`Sleep Profile.txt`, `Arou
 
 ## File Layout
 
-- `sub-insomnia01/`..`sub-insomnia11/` and `sub-normal01/`..`sub-normal11/`: per-participant directories containing `eeg/*_task-sleep_eeg.edf`, `*_task-sleep_eeg.json`, `*_task-sleep_channels.tsv`, and `*_task-sleep_events.tsv`.
+- `sub-insomnia01/`..`sub-insomnia11/` and `sub-normal01/`..`sub-normal11/`: per-participant directories containing `sub-*_scans.tsv` at each subject root (`filename` and `acq_time=n/a`, 22 files total) and `eeg/` subdirectories with `*_task-sleep_eeg.edf`, `*_task-sleep_eeg.json`, `*_task-sleep_channels.tsv`, and `*_task-sleep_events.tsv`.
 - Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-sleep_events.json`, `CHANGES`, `LICENSE`, and `README`.
 - `sourcedata/README`: manifest summarizing upstream Mendeley v4 files converted or omitted from this release.
 - `derivatives/neuralreport/`: automated BIDS quality-control summary (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not part of the upstream Mendeley deposit.
