@@ -10,11 +10,11 @@ Overnight polysomnographic (PSG) recordings (`DatasetType: "raw"`) from 22 adult
 
 Total duration across all 22 EDF recordings (`task-sleep`) is `176.44 hours` (`635,176.0 s`) measured directly from the EDF headers.
 
-## Participant demographics and upstream row alignment (`PSG_Psycho_Normal.xlsx`)
+## Participant cohort and `participants.tsv`
 
-Although one sentence of the Mendeley abstract says '60 subjects', both companion articles (Rezaei et al. 2017 Data in Brief sec. 1.1 and Rezaei et al. 2019 JMSS) and all 22 rows/folders of PSG_Psycho_Normal.xlsx, PSG_Outputs.rar, and the Mendeley v4 EDF archive specify 22 participants (11 insomnia + 11 normal sleep; 14 females, 8 males, ages 18-63 years).
+Although one sentence of the Mendeley abstract says '60 subjects', both companion articles (Rezaei et al. 2017 *Data in Brief* sec. 1.1 and Rezaei et al. 2019 *JMSS*) and all 22 EDF recordings in the Mendeley v4 archive comprise 22 participants (11 insomnia + 11 normal sleep; 14 females, 8 males, ages 18–63 years).
 
-De-identified demographic and clinical PSG summary covariates from `PSG_Psycho_Normal.xlsx` (`sex`, `age`, `height_cm`, `weight_kg`, `bmi`, `education`, `employment_status`, `marital_status`, `psqi_total`, `ess_total`, `stop_bang_score`, `tst_hours`, `sleep_efficiency_pct`, `ahi`, `rdi`, `plms_index`, and `xlsx_row_label`) are provided in `participants.tsv` and `participants.json`, while `Year`, `Month`, and `Day` recording dates are omitted for de-identification. In `PSG_Psycho_Normal.xlsx`, the 11 normal rows follow `Normal_Subject_01..11` directly, whereas the 11 insomnia rows were sorted chronologically by recording date and auto-numbered `Raw_Signal_Psycophysiological_Insomnia_01..11`; each BIDS subject was aligned 1-to-1 using the unique recording date in the un-anonymized upstream EDF header / `PSG_Outputs.rar` header and cross-verified against scored Total Sleep Time (`r = 0.9994` between `Sleep Profile.txt` sleep epochs and `tst_hours`). On `sub-insomnia07` (`xlsx_row_label = Raw_Signal_Psycophysiological_Insomnia_05`), upstream entered `Height = 78` and `Weight = 164` transposed relative to `BMI = 29` (`78 / 1.64^2 = 29.0`); those numbers are preserved as published in `participants.tsv` and noted in `participants.json`.
+For de-identification, `participants.tsv` and `participants.json` in this BIDS release include only `participant_id` (`sub-insomnia01`..`sub-insomnia11`, `sub-normal01`..`sub-normal11`) and `group` (`insomnia` or `normal`). Individual-level demographic, questionnaire, date, and clinical summary columns from the upstream workbook `PSG_Psycho_Normal.xlsx` are omitted from this release.
 
 ## Acquisition, instrument filtering, and channel referencing
 
@@ -25,21 +25,23 @@ Signals were recorded at `256.0 Hz` (`50 Hz` mains) with a `SOMNOmedics SOMNOscr
 
 ## Scored sleep stages and microstructure events (`PSG_Outputs.rar`)
 
-All 22 subject folders in upstream `PSG_Outputs.rar` (`Sleep Profile.txt`, `Arousal.txt`, `REM.txt`, and `Spindle  K.txt`) were converted into `sub-*/eeg/*_task-sleep_events.tsv` and documented in `task-sleep_events.json` (`53,572` total event rows across the 22 recordings: `21,185` 30 s sleep-stage epochs across `Wake`, `Stage 1`–`Stage 4`, `Rem`, `Movement`, and initial pre-lights-off code `A`; `3,413` `Arousal EEG` / `Arousal EMG` events; `9,502` `REM` / `Blink` events; and `19,472` `Spindle` / `K-Complex` events). Event onsets are aligned to each recording's exact un-anonymized upstream EDF header start timestamp (`t = 0 s`, matching `Arousal.txt`/`REM.txt` `Start Time` to the second on 21/22 recordings and accounting for the `18 s` header start offset `23:54:18` vs `23:54:00` on `sub-insomnia01` so both end at `07:54:00`), with boundary 30 s `Sleep Profile.txt` epochs clipped to `[0, RecordingDuration]`.
+All 22 subject folders in upstream `PSG_Outputs.rar` (`Sleep Profile.txt`, `Arousal.txt`, `REM.txt`, and `Spindle  K.txt`) were converted into `sub-*/eeg/*_task-sleep_events.tsv` and documented in `task-sleep_events.json` (`53,572` total event rows across the 22 recordings: `21,185` 30 s sleep-stage epochs across `Wake`, `Stage 1`–`Stage 4`, `Rem`, `Movement`, and initial pre-lights-off code `A`; `3,413` `Arousal EEG` / `Arousal EMG` events; `9,502` `REM` / `Blink` events; and `19,472` `Spindle` / `K-Complex` events). Event onsets are relative to each recording start (`t = 0 s`) and boundary 30 s `Sleep Profile.txt` epochs are clipped to `[0, RecordingDuration]`.
+
+## File Layout
+
+- `sub-insomnia01/`..`sub-insomnia11/` and `sub-normal01/`..`sub-normal11/`: per-participant directories containing `eeg/*_task-sleep_eeg.edf`, `*_task-sleep_eeg.json`, `*_task-sleep_channels.tsv`, and `*_task-sleep_events.tsv`.
+- Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-sleep_events.json`, `CHANGES`, `LICENSE`, and `README`.
+- `sourcedata/README`: manifest summarizing upstream Mendeley v4 files converted or omitted from this release.
+- `derivatives/neuralreport/`: automated BIDS quality-control summary (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not part of the upstream Mendeley deposit.
 
 ## Upstream files omitted from BIDS (`sourcedata/README`)
 
-As cataloged in `sourcedata/README`, non-BIDS derived files from Mendeley v4 remain at `10.17632/3hx58k232n.4` and are omitted here: `PSD_Normal_Subjects.zip` (569.3 MB), `PSD_Psycophysiological_Insomnia.zip` (560.1 MB), `Poincare_Result.xlsx` (11.0 KB), `Matlab_Codes.rar` (1.7 KB: `Delta_Theta_Alpha_Beta_Calc.m`, `poincare.m`, `Power_Spectural_Density_Calculate.m`), continuous derived band-power/reliability exports inside `PSG_Outputs.rar` (`Alpha+Beta FFT.txt`, `Delta FFT.txt`, `Sigma FFT.txt`, `Sleep Profile Reliability.txt`), and recording dates / item-level clinical questionnaire columns of `PSG_Psycho_Normal.xlsx`.
-
-## Quality-control derivatives
-
-- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not part of the upstream Mendeley deposit.
+As cataloged in `sourcedata/README`, non-BIDS derived files and individual-level workbook tables from Mendeley v4 remain at `10.17632/3hx58k232n.4` and are omitted here: `PSD_Normal_Subjects.zip`, `PSD_Psycophysiological_Insomnia.zip`, `Poincare_Result.xlsx`, `Matlab_Codes.rar`, continuous derived band-power/reliability exports inside `PSG_Outputs.rar` (`Alpha+Beta FFT.txt`, `Delta FFT.txt`, `Sigma FFT.txt`, `Sleep Profile Reliability.txt`), and `PSG_Psycho_Normal.xlsx`.
 
 ## Licence and ethics approvals
 
-- Licence: `CC-BY-4.0` (matching the upstream Mendeley Data v4 record).
+- Licence: `CC-BY-4.0` (matching the upstream Mendeley Data v4 record; see `LICENSE`).
 - Ethics approval (from Rezaei et al., 2019, https://doi.org/10.4103/jmss.jmss_51_18, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "Ethical approval for this work was done by the Ethics Committee of Kermanshah University of Medical Sciences (KUMS), and informed consent was completed all individuals."
-
 
 ## Verified File Counts
 - **Participants:** 22

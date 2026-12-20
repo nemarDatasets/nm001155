@@ -1,2 +1,7 @@
-1.0.8 2026-12-19
-  - Updated README with exact verified participant (22) and recording (22) counts.
+1.0.9	2026-12-20
+	- Reconciled README and sourcedata/README with participants.tsv/participants.json (which contain only participant_id and group).
+	- Removed individual-level linkage details from README and sourcedata/README (sub-insomnia07 spreadsheet row label/transposed height-weight note, recording-date alignment description, and sub-insomnia01 unaltered recording start times) to retain aggregate cohort information only.
+	- Added File Layout section and wrote official CC-BY-4.0 LICENSE text.
+
+1.0.8	2026-12-19
+	- Updated README with exact verified participant (22) and recording (22) counts.
