@@ -24,5 +24,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "Ethical approval for this work was done by the Ethics Committee of Kermanshah University of Medical Sciences (KUMS), and informed consent was completed all individuals."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001155"
 }
